@@ -1,0 +1,602 @@
+{
+  "gameId": "gta_iv",
+  "contentVersion": 3,
+  "cheats": [
+    {
+      "id": "gta_iv_health_armor_ammo",
+      "title": "Health, Armor, Ammo & Repair",
+      "categorySlug": "player",
+      "description": "Refills Niko's health, armor, ammunition, and repairs your current vehicle.",
+      "effect": "Complete combat restore via Liberty City phone number.",
+      "notes": "After dialing once, GTA IV saves the cheat in your phone's Cheats menu.",
+      "tags": [
+        "health",
+        "full health",
+        "heal",
+        "armor",
+        "ammo",
+        "repair",
+        "phone"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "482-555-0100"
+          ],
+          "activationInstructions": "Open Niko's phone, press Up twice for keypad, dial the number, and press Call."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_health_armor_repair",
+      "title": "Health, Armor & Repair",
+      "categorySlug": "player",
+      "description": "Restores health, armor, and vehicle condition.",
+      "effect": "Full heal plus instant vehicle repair.",
+      "tags": [
+        "health",
+        "full health",
+        "heal",
+        "armor",
+        "repair",
+        "phone"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "362-555-0100"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_weapons_t1",
+      "title": "Weapons Set 1",
+      "categorySlug": "weapons",
+      "description": "Grants Niko's street weapon loadout.",
+      "effect": "Knife, Molotovs, Pistol, Pump Shotgun, Micro SMG, AK-47, Sniper, and RPG.",
+      "tags": [
+        "weapons",
+        "guns",
+        "ammo",
+        "rpg",
+        "tier 1",
+        "phone"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "486-555-0150"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_weapons_t2",
+      "title": "Weapons Set 2 (Advanced)",
+      "categorySlug": "weapons",
+      "description": "Grants Niko's tactical weapon loadout.",
+      "effect": "Bat, Grenades, Combat Pistol, Combat Shotgun, SMG, Carbine Rifle, Combat Sniper, and RPG.",
+      "tags": [
+        "weapons",
+        "guns",
+        "all weapons",
+        "ammo",
+        "rpg",
+        "tier 2",
+        "phone"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "486-555-0100"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_clear_wanted",
+      "title": "Clear Wanted Level",
+      "categorySlug": "player",
+      "description": "Clears active Liberty City police pursuit.",
+      "effect": "Drops all wanted stars immediately.",
+      "tags": [
+        "no police",
+        "remove police",
+        "clear police",
+        "no cops",
+        "police",
+        "wanted",
+        "stars",
+        "phone"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "267-555-0100"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_raise_wanted",
+      "title": "Raise Wanted Level (+1 Star)",
+      "categorySlug": "player",
+      "description": "Adds one police wanted star.",
+      "effect": "Escalates law enforcement pursuit intensity.",
+      "tags": [
+        "police",
+        "cops",
+        "wanted",
+        "5 stars",
+        "6 stars",
+        "stars",
+        "raise wanted",
+        "phone"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "267-555-0150"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_annihilator",
+      "title": "Spawn Annihilator Helicopter",
+      "categorySlug": "vehicles",
+      "description": "Spawns the armed Annihilator tactical helicopter.",
+      "effect": "Delivers a heavy black military chopper nearby.",
+      "tags": [
+        "annihilator",
+        "helicopter",
+        "chopper",
+        "heli",
+        "aircraft",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "359-555-0100"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone in an open area."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_turismo",
+      "title": "Spawn Turismo Supercar",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Grotti Turismo exotic coupe.",
+      "effect": "Delivers one of Liberty City's sleekest supercars.",
+      "tags": [
+        "turismo",
+        "supercar",
+        "sports car",
+        "car",
+        "fast car",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Steam Community"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "227-555-0147"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_super_gt",
+      "title": "Spawn Super GT",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Dewbauchee Super GT sports car.",
+      "effect": "Delivers the luxury grand tourer immediately.",
+      "tags": [
+        "super gt",
+        "sports car",
+        "car",
+        "fast car",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "227-555-0168"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_comet",
+      "title": "Spawn Comet Sports Car",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Pfister Comet sports coupe.",
+      "effect": "Delivers the classic rear-engine sports car.",
+      "tags": [
+        "comet",
+        "sports car",
+        "car",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "227-555-0175"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_cognoscenti",
+      "title": "Spawn Cognoscenti",
+      "categorySlug": "vehicles",
+      "description": "Spawns the executive Enus Cognoscenti sedan.",
+      "effect": "Delivers a luxury mob sedan.",
+      "tags": [
+        "cognoscenti",
+        "luxury",
+        "sedan",
+        "car",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "227-555-0142"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_fib_buffalo",
+      "title": "Spawn FIB Buffalo",
+      "categorySlug": "vehicles",
+      "description": "Spawns the unmarked FIB Buffalo pursuit cruiser.",
+      "effect": "Delivers a fast federal muscle sedan with sirens.",
+      "tags": [
+        "fib",
+        "police car",
+        "cruiser",
+        "buffalo",
+        "car",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "227-555-0100"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_nrg900",
+      "title": "Spawn NRG-900 Motorcycle",
+      "categorySlug": "vehicles",
+      "description": "Spawns the high-speed NRG-900 superbike.",
+      "effect": "Delivers one of Liberty City's fastest motorcycles.",
+      "tags": [
+        "nrg900",
+        "bike",
+        "motorcycle",
+        "fast bike",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "625-555-0100"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_sanchez",
+      "title": "Spawn Sanchez Dirt Bike",
+      "categorySlug": "vehicles",
+      "description": "Spawns the rugged Sanchez off-road bike.",
+      "effect": "Great for stairs, parks, and stunt jumps.",
+      "tags": [
+        "sanchez",
+        "dirt bike",
+        "motorcycle",
+        "bike",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "625-555-0150"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_jetmax",
+      "title": "Spawn Jetmax Speedboat",
+      "categorySlug": "vehicles",
+      "description": "Spawns the fast Jetmax speedboat.",
+      "effect": "Delivers a sleek racing boat (use near water).",
+      "tags": [
+        "jetmax",
+        "boat",
+        "speedboat",
+        "water",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "938-555-0100"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad near the shore."
+        }
+      ]
+    },
+    {
+      "id": "gta_iv_weather",
+      "title": "Change Weather",
+      "categorySlug": "world",
+      "description": "Cycles Liberty City weather states.",
+      "effect": "Advances through sunny, overcast, rain, lightning, and foggy conditions.",
+      "tags": [
+        "weather",
+        "rain",
+        "sun",
+        "fog",
+        "storm",
+        "phone"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_3",
+            "xbox_series",
+            "xbox_one",
+            "xbox_360",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "468-555-0100"
+          ],
+          "activationInstructions": "Dial on Niko's in-game cell phone keypad; re-dial to cycle."
+        }
+      ]
+    }
+  ]
+}

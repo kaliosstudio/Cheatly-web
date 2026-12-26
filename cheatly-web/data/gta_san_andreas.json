@@ -1,0 +1,3126 @@
+{
+  "gameId": "gta_san_andreas",
+  "contentVersion": 3,
+  "cheats": [
+    {
+      "id": "gta_sa_hesoyam",
+      "title": "Health, Armor & $250,000",
+      "categorySlug": "player",
+      "description": "The iconic San Andreas lifesaver code.",
+      "effect": "Fully restores health, armor, repairs your current vehicle, and grants $250,000.",
+      "tags": [
+        "hesoyam",
+        "health",
+        "full health",
+        "heal",
+        "armor",
+        "money",
+        "cash",
+        "rich",
+        "repair",
+        "250k"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R2",
+            "L1",
+            "CROSS",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay without pausing."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RT",
+            "LB",
+            "A",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay without pausing."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "H",
+            "E",
+            "S",
+            "O",
+            "Y",
+            "A",
+            "M"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_infinite_health",
+      "title": "Infinite Health",
+      "categorySlug": "player",
+      "description": "Near-invincibility against bullets, punches, and fires.",
+      "effect": "Blocks most gunfire and melee damage. Explosions, falls, and drowning can still hurt you.",
+      "tags": [
+        "baguvix",
+        "god mode",
+        "invincible",
+        "immortal",
+        "infinite health",
+        "health"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "CROSS",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "R1",
+            "RIGHT",
+            "DOWN",
+            "UP",
+            "TRIANGLE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "A",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "RB",
+            "RIGHT",
+            "DOWN",
+            "UP",
+            "Y"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "B",
+            "A",
+            "G",
+            "U",
+            "V",
+            "I",
+            "X"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_clear_wanted",
+      "title": "Clear Wanted Level",
+      "categorySlug": "player",
+      "description": "Removes all police stars immediately.",
+      "effect": "Drops active wanted status back to zero stars.",
+      "tags": [
+        "no police",
+        "clear police",
+        "remove police",
+        "no cops",
+        "clear stars",
+        "wanted down",
+        "wanted",
+        "police",
+        "asnaeb"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R1",
+            "CIRCLE",
+            "R2",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RB",
+            "B",
+            "RT",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "A",
+            "S",
+            "N",
+            "A",
+            "E",
+            "B"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_raise_wanted",
+      "title": "Raise Wanted Level (+2 Stars)",
+      "categorySlug": "player",
+      "description": "Adds two stars to your current police pursuit.",
+      "effect": "Escalates law enforcement response by 2 wanted stars.",
+      "tags": [
+        "police",
+        "cops",
+        "wanted",
+        "stars",
+        "raise wanted",
+        "more police",
+        "osrblhh"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R1",
+            "CIRCLE",
+            "R2",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RB",
+            "B",
+            "RT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "O",
+            "S",
+            "R",
+            "B",
+            "L",
+            "H",
+            "H"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_never_wanted",
+      "title": "Never Wanted",
+      "categorySlug": "player",
+      "description": "Permanently disables police chases until toggled off.",
+      "effect": "Locks your wanted level at zero so cops ignore all crimes.",
+      "tags": [
+        "no police",
+        "never wanted",
+        "no cops",
+        "zero stars",
+        "disable police",
+        "police",
+        "aezakmi"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "91Mobiles"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "A",
+            "E",
+            "Z",
+            "A",
+            "K",
+            "M",
+            "I"
+          ],
+          "activationInstructions": "Type directly during gameplay. Re-enter to disable."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_six_stars",
+      "title": "6-Star Wanted Level",
+      "categorySlug": "player",
+      "description": "Immediately triggers the maximum military pursuit.",
+      "effect": "Sets wanted level straight to 6 stars with tanks and FBI.",
+      "tags": [
+        "5 stars",
+        "6 stars",
+        "max stars",
+        "max wanted",
+        "police",
+        "cops",
+        "army",
+        "military",
+        "bringiton"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Elespanol"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "B",
+            "R",
+            "I",
+            "N",
+            "G",
+            "I",
+            "T",
+            "O",
+            "N"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_weapons_tier1",
+      "title": "Weapon Set 1 (Thug's Tools)",
+      "categorySlug": "weapons",
+      "description": "Grants the classic street-tier weapon kit.",
+      "effect": "Includes bat, pistol, shotgun, mini SMG, AK-47, RPG, Molotovs, spray can, and knuckles.",
+      "tags": [
+        "weapons",
+        "guns",
+        "all weapons",
+        "ammo",
+        "loadout",
+        "lxgiwyl",
+        "thug"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R2",
+            "L1",
+            "R2",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RT",
+            "LB",
+            "RT",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "L",
+            "X",
+            "G",
+            "I",
+            "W",
+            "Y",
+            "L"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_weapons_tier2",
+      "title": "Weapon Set 2 (Pro Tools)",
+      "categorySlug": "weapons",
+      "description": "Grants the professional-grade weapon kit.",
+      "effect": "Includes Desert Eagle, Sawed-Off Shotgun, Tec-9, M4, Sniper, Flamethrower, and grenades.",
+      "tags": [
+        "weapons",
+        "guns",
+        "ammo",
+        "loadout",
+        "professionalskit",
+        "tier 2"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R2",
+            "L1",
+            "R2",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "DOWN",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RT",
+            "LB",
+            "RT",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "DOWN",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "P",
+            "R",
+            "O",
+            "F",
+            "E",
+            "S",
+            "S",
+            "I",
+            "O",
+            "N",
+            "A",
+            "L",
+            "S",
+            "K",
+            "I",
+            "T"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_weapons_tier3",
+      "title": "Weapon Set 3 (Nutter Tools)",
+      "categorySlug": "weapons",
+      "description": "Grants the heavy military-grade weapon kit.",
+      "effect": "Includes chainsaw, silenced pistol, combat shotgun, M4, RPG, and satchel charges.",
+      "tags": [
+        "weapons",
+        "guns",
+        "heavy",
+        "rpg",
+        "chainsaw",
+        "uzumymw",
+        "tier 3"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "91Mobiles"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R2",
+            "L1",
+            "R2",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RT",
+            "LB",
+            "RT",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "U",
+            "Z",
+            "U",
+            "M",
+            "Y",
+            "M",
+            "W"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_infinite_ammo",
+      "title": "Infinite Ammo (No Reload)",
+      "categorySlug": "weapons",
+      "description": "Unlimited bullets with zero reloading across every weapon.",
+      "effect": "Ammo counters lock permanently and weapons never need to reload.",
+      "tags": [
+        "infinite ammo",
+        "unlimited ammo",
+        "no reload",
+        "bullets",
+        "ammo",
+        "weapons",
+        "fullclip"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "L1",
+            "R1",
+            "SQUARE",
+            "R1",
+            "LEFT",
+            "R2",
+            "R1",
+            "LEFT",
+            "SQUARE",
+            "DOWN",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LB",
+            "RB",
+            "X",
+            "RB",
+            "LEFT",
+            "RT",
+            "RB",
+            "LEFT",
+            "X",
+            "DOWN",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "F",
+            "U",
+            "L",
+            "L",
+            "C",
+            "L",
+            "I",
+            "P"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_jetpack",
+      "title": "Spawn Jetpack",
+      "categorySlug": "vehicles",
+      "description": "Equips CJ with the iconic dual-thruster jetpack.",
+      "effect": "Grants immediate free flight across all of San Andreas.",
+      "tags": [
+        "jetpack",
+        "fly",
+        "rocketman",
+        "vehicle",
+        "air"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GTABase"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "RIGHT",
+            "L1",
+            "L2",
+            "R1",
+            "R2",
+            "UP",
+            "DOWN",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "RIGHT",
+            "LB",
+            "LT",
+            "RB",
+            "RT",
+            "UP",
+            "DOWN",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "R",
+            "O",
+            "C",
+            "K",
+            "E",
+            "T",
+            "M",
+            "A",
+            "N"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_hydra",
+      "title": "Spawn Hydra Fighter Jet",
+      "categorySlug": "vehicles",
+      "description": "Spawns the VTOL Hydra military fighter jet.",
+      "effect": "Delivers a supersonic fighter jet with hover thrusters and heat-seeking missiles.",
+      "tags": [
+        "hydra",
+        "jet",
+        "plane",
+        "fighter",
+        "aircraft",
+        "fly",
+        "jumpjet"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "TRIANGLE",
+            "TRIANGLE",
+            "SQUARE",
+            "CIRCLE",
+            "CROSS",
+            "L1",
+            "L1",
+            "DOWN",
+            "UP"
+          ],
+          "activationInstructions": "Enter in a wide open space."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "Y",
+            "Y",
+            "X",
+            "B",
+            "A",
+            "LB",
+            "LB",
+            "DOWN",
+            "UP"
+          ],
+          "activationInstructions": "Enter in a wide open space."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "J",
+            "U",
+            "M",
+            "P",
+            "J",
+            "E",
+            "T"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_rhino",
+      "title": "Spawn Rhino Tank",
+      "categorySlug": "vehicles",
+      "description": "Spawns the armored Rhino battle tank.",
+      "effect": "Delivers the nearly indestructible military tank with explosive cannon.",
+      "tags": [
+        "tank",
+        "rhino",
+        "military",
+        "army",
+        "aiwprton",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "CIRCLE",
+            "L1",
+            "CIRCLE",
+            "CIRCLE",
+            "CIRCLE",
+            "L1",
+            "L2",
+            "R1",
+            "TRIANGLE",
+            "CIRCLE",
+            "TRIANGLE"
+          ],
+          "activationInstructions": "Enter in an open street."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "B",
+            "LB",
+            "B",
+            "B",
+            "B",
+            "LB",
+            "LT",
+            "RB",
+            "Y",
+            "B",
+            "Y"
+          ],
+          "activationInstructions": "Enter in an open street."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "A",
+            "I",
+            "W",
+            "P",
+            "R",
+            "T",
+            "O",
+            "N"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_hunter",
+      "title": "Spawn Hunter Helicopter",
+      "categorySlug": "vehicles",
+      "description": "Spawns the armed Hunter attack helicopter.",
+      "effect": "Delivers a heavy combat gunship with rockets and autocannon.",
+      "tags": [
+        "hunter",
+        "helicopter",
+        "chopper",
+        "heli",
+        "aircraft",
+        "ohdude"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "CROSS",
+            "L1",
+            "CIRCLE",
+            "CIRCLE",
+            "L1",
+            "CIRCLE",
+            "R1",
+            "R2",
+            "L2",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter in an open area."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "A",
+            "LB",
+            "B",
+            "B",
+            "LB",
+            "B",
+            "RB",
+            "RT",
+            "LT",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter in an open area."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "O",
+            "H",
+            "D",
+            "U",
+            "D",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_monster",
+      "title": "Spawn Monster Truck",
+      "categorySlug": "vehicles",
+      "description": "Spawns a huge lifted Monster Truck.",
+      "effect": "Crushes traffic effortlessly across streets and hills.",
+      "tags": [
+        "monster",
+        "truck",
+        "car",
+        "monstermash",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "UP",
+            "R1",
+            "R1",
+            "R1",
+            "DOWN",
+            "TRIANGLE",
+            "TRIANGLE",
+            "CROSS",
+            "CIRCLE",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "UP",
+            "RB",
+            "RB",
+            "RB",
+            "DOWN",
+            "Y",
+            "Y",
+            "A",
+            "B",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "M",
+            "O",
+            "N",
+            "S",
+            "T",
+            "E",
+            "R",
+            "M",
+            "A",
+            "S",
+            "H"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_flying_cars",
+      "title": "Flying Cars",
+      "categorySlug": "world",
+      "description": "Gives every land vehicle wings to soar through the sky.",
+      "effect": "Build speed and pull back to lift off and fly any car.",
+      "tags": [
+        "flying cars",
+        "cars fly",
+        "fly",
+        "chittychittybangbang",
+        "funny",
+        "car"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "SQUARE",
+            "DOWN",
+            "L2",
+            "UP",
+            "L1",
+            "CIRCLE",
+            "UP",
+            "CROSS",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly; accelerate in any car to take flight."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "X",
+            "DOWN",
+            "LT",
+            "UP",
+            "LB",
+            "B",
+            "UP",
+            "A",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly; accelerate in any car to take flight."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "C",
+            "H",
+            "I",
+            "T",
+            "T",
+            "Y",
+            "C",
+            "H",
+            "I",
+            "T",
+            "T",
+            "Y",
+            "B",
+            "A",
+            "N",
+            "G",
+            "B",
+            "A",
+            "N",
+            "G"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_all_nitro",
+      "title": "All Cars Have Nitro",
+      "categorySlug": "vehicles",
+      "description": "Equips every vehicle in the world with nitro boost.",
+      "effect": "Press fire/boost while driving any car for explosive acceleration.",
+      "tags": [
+        "nitro",
+        "boost",
+        "fast car",
+        "speed",
+        "speedfreak",
+        "cars"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "TRIANGLE",
+            "R1",
+            "L1",
+            "UP",
+            "SQUARE",
+            "TRIANGLE",
+            "DOWN",
+            "CIRCLE",
+            "L2",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "Y",
+            "RB",
+            "LB",
+            "UP",
+            "X",
+            "Y",
+            "DOWN",
+            "B",
+            "LT",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "S",
+            "P",
+            "E",
+            "E",
+            "D",
+            "F",
+            "R",
+            "E",
+            "A",
+            "K"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_chaos_mode",
+      "title": "Chaos Mode",
+      "categorySlug": "world",
+      "description": "Triggers full-city pedestrian riot.",
+      "effect": "Pedestrians attack each other across the map.",
+      "tags": [
+        "chaos",
+        "riot",
+        "crazy",
+        "stateofemergency",
+        "funny",
+        "pedestrians"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "LEFT",
+            "UP",
+            "LEFT",
+            "CROSS",
+            "R2",
+            "R1",
+            "L2",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "LEFT",
+            "UP",
+            "LEFT",
+            "A",
+            "RT",
+            "RB",
+            "LT",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "S",
+            "T",
+            "A",
+            "T",
+            "E",
+            "O",
+            "F",
+            "E",
+            "M",
+            "E",
+            "R",
+            "G",
+            "E",
+            "N",
+            "C",
+            "Y"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_aggressive_traffic",
+      "title": "Aggressive Drivers",
+      "categorySlug": "world",
+      "description": "Turns every AI driver reckless and hostile.",
+      "effect": "Traffic ignores signals, speeds recklessly, and rams into everything.",
+      "tags": [
+        "traffic",
+        "aggressive",
+        "drivers",
+        "crazy",
+        "ylteicz"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "CIRCLE",
+            "R1",
+            "L2",
+            "LEFT",
+            "R1",
+            "L1",
+            "R2",
+            "L2"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "B",
+            "RB",
+            "LT",
+            "LEFT",
+            "RB",
+            "LB",
+            "RT",
+            "LT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "Y",
+            "L",
+            "T",
+            "E",
+            "I",
+            "C",
+            "Z"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_sunny_weather",
+      "title": "Very Sunny Weather",
+      "categorySlug": "world",
+      "description": "Switches skies to bright clear sunshine.",
+      "effect": "Clears storms and fog instantly for crisp sunny lighting.",
+      "tags": [
+        "weather",
+        "sunny",
+        "clear",
+        "sun",
+        "icikpyh"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "CROSS",
+            "L1",
+            "L1",
+            "L2",
+            "L2",
+            "L2",
+            "SQUARE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "A",
+            "LB",
+            "LB",
+            "LT",
+            "LT",
+            "LT",
+            "X"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "I",
+            "C",
+            "I",
+            "K",
+            "P",
+            "Y",
+            "H"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_stormy_weather",
+      "title": "Stormy Weather",
+      "categorySlug": "world",
+      "description": "Summons thunder, lightning, and heavy downpour.",
+      "effect": "Sets weather to a dramatic thunderstorm.",
+      "tags": [
+        "weather",
+        "rain",
+        "storm",
+        "thunder",
+        "auifrvqs"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "CROSS",
+            "L1",
+            "L1",
+            "L2",
+            "L2",
+            "L2",
+            "CIRCLE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "A",
+            "LB",
+            "LB",
+            "LT",
+            "LT",
+            "LT",
+            "B"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "A",
+            "U",
+            "I",
+            "F",
+            "R",
+            "V",
+            "Q",
+            "S"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_midnight",
+      "title": "Always Midnight",
+      "categorySlug": "world",
+      "description": "Locks the in-game clock at midnight.",
+      "effect": "Keeps the world permanently at 00:00 night time.",
+      "tags": [
+        "night",
+        "midnight",
+        "time",
+        "clock",
+        "nightprowler"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "CIRCLE",
+            "L1",
+            "SQUARE",
+            "L1",
+            "SQUARE",
+            "SQUARE",
+            "SQUARE",
+            "L1",
+            "TRIANGLE",
+            "CIRCLE",
+            "TRIANGLE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "B",
+            "LB",
+            "X",
+            "LB",
+            "X",
+            "X",
+            "X",
+            "LB",
+            "Y",
+            "B",
+            "Y"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "N",
+            "I",
+            "G",
+            "H",
+            "T",
+            "P",
+            "R",
+            "O",
+            "W",
+            "L",
+            "E",
+            "R"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_max_muscle",
+      "title": "Max Muscle",
+      "categorySlug": "player",
+      "description": "Sets CJ muscle stat to 100%.",
+      "effect": "Maximizes physique and melee punch damage.",
+      "tags": [
+        "muscle",
+        "strength",
+        "buff",
+        "gym",
+        "stats",
+        "buffmeup"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "TRIANGLE",
+            "UP",
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "SQUARE",
+            "CIRCLE",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "Y",
+            "UP",
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "X",
+            "B",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "B",
+            "U",
+            "F",
+            "F",
+            "M",
+            "E",
+            "U",
+            "P"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_max_fat",
+      "title": "Max Fat",
+      "categorySlug": "player",
+      "description": "Sets CJ fat stat to maximum.",
+      "effect": "Instantly makes CJ overweight.",
+      "tags": [
+        "fat",
+        "stats",
+        "btcdbcb",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "TRIANGLE",
+            "UP",
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "SQUARE",
+            "CIRCLE",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "Y",
+            "UP",
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "X",
+            "B",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "B",
+            "T",
+            "C",
+            "D",
+            "B",
+            "C",
+            "B"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_max_respect",
+      "title": "Max Respect",
+      "categorySlug": "player",
+      "description": "Maxes gang respect stat.",
+      "effect": "Recruit larger Grove Street squads immediately.",
+      "tags": [
+        "respect",
+        "gang",
+        "stats",
+        "worshipme"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "L1",
+            "R1",
+            "TRIANGLE",
+            "DOWN",
+            "R2",
+            "CROSS",
+            "L1",
+            "UP",
+            "L2",
+            "L2",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LB",
+            "RB",
+            "Y",
+            "DOWN",
+            "RT",
+            "A",
+            "LB",
+            "UP",
+            "LT",
+            "LT",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "W",
+            "O",
+            "R",
+            "S",
+            "H",
+            "I",
+            "P",
+            "M",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_max_stamina",
+      "title": "Max Stamina",
+      "categorySlug": "player",
+      "description": "Infinite sprint and cycling endurance.",
+      "effect": "Run, swim, and bike forever without tiring.",
+      "tags": [
+        "stamina",
+        "sprint",
+        "run",
+        "endurance",
+        "vkypqcf"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "V",
+            "K",
+            "Y",
+            "P",
+            "Q",
+            "C",
+            "F"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_max_lung",
+      "title": "Infinite Lung Capacity",
+      "categorySlug": "player",
+      "description": "Unlimited oxygen underwater.",
+      "effect": "Dive indefinitely without drowning.",
+      "tags": [
+        "oxygen",
+        "lung",
+        "swim",
+        "water",
+        "underwater",
+        "cvwkxam"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "LEFT",
+            "L1",
+            "DOWN",
+            "DOWN",
+            "R2",
+            "DOWN",
+            "L2",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "LEFT",
+            "LB",
+            "DOWN",
+            "DOWN",
+            "RT",
+            "DOWN",
+            "LT",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "C",
+            "V",
+            "W",
+            "K",
+            "X",
+            "A",
+            "M"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_hitman_weapons",
+      "title": "Hitman Rank (All Weapons)",
+      "categorySlug": "weapons",
+      "description": "Sets every weapon skill to Hitman level.",
+      "effect": "Unlocks dual-wielding and maximum accuracy/fire rate.",
+      "tags": [
+        "hitman",
+        "skills",
+        "weapons",
+        "dual wield",
+        "professionalkiller"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "SQUARE",
+            "CROSS",
+            "LEFT",
+            "R1",
+            "R2",
+            "LEFT",
+            "DOWN",
+            "DOWN",
+            "L1",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "X",
+            "A",
+            "LEFT",
+            "RB",
+            "RT",
+            "LEFT",
+            "DOWN",
+            "DOWN",
+            "LB",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "P",
+            "R",
+            "O",
+            "F",
+            "E",
+            "S",
+            "S",
+            "I",
+            "O",
+            "N",
+            "A",
+            "L",
+            "K",
+            "I",
+            "L",
+            "L",
+            "E",
+            "R"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_max_vehicle_stats",
+      "title": "Max Driving & Flying Stats",
+      "categorySlug": "vehicles",
+      "description": "Maxes car, bike, cycle, and plane handling skills.",
+      "effect": "Instant expert control in every vehicle class.",
+      "tags": [
+        "driving",
+        "flying",
+        "stats",
+        "skills",
+        "naturaltalent"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "N",
+            "A",
+            "T",
+            "U",
+            "R",
+            "A",
+            "L",
+            "T",
+            "A",
+            "L",
+            "E",
+            "N",
+            "T"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_super_jump",
+      "title": "Super Jump",
+      "categorySlug": "player",
+      "description": "Boosts jump height up to 10× normal.",
+      "effect": "Leap cleanly over fences, cars, and low roofs.",
+      "tags": [
+        "super jump",
+        "jump",
+        "kangaroo",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "UP",
+            "UP",
+            "TRIANGLE",
+            "TRIANGLE",
+            "UP",
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "SQUARE",
+            "R2",
+            "R2"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "UP",
+            "UP",
+            "Y",
+            "Y",
+            "UP",
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "X",
+            "RT",
+            "RT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "K",
+            "A",
+            "N",
+            "G",
+            "A",
+            "R",
+            "O",
+            "O"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_mega_bmx",
+      "title": "Mega Bunny Hop (BMX)",
+      "categorySlug": "vehicles",
+      "description": "Launch bikes 100 feet into the air.",
+      "effect": "Hold jump on a bicycle for massive sky-high leaps.",
+      "tags": [
+        "bmx",
+        "bike",
+        "bunny hop",
+        "jump",
+        "cjphonehome",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "C",
+            "J",
+            "P",
+            "H",
+            "O",
+            "N",
+            "E",
+            "H",
+            "O",
+            "M",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_parachute",
+      "title": "Spawn Parachute",
+      "categorySlug": "player",
+      "description": "Equips a parachute instantly.",
+      "effect": "Adds a deployable parachute to your inventory.",
+      "tags": [
+        "parachute",
+        "skydive",
+        "fly",
+        "jump"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "RIGHT",
+            "L1",
+            "L2",
+            "R1",
+            "R2",
+            "R2",
+            "UP",
+            "DOWN",
+            "RIGHT",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "RIGHT",
+            "LB",
+            "LT",
+            "RB",
+            "RT",
+            "RT",
+            "UP",
+            "DOWN",
+            "RIGHT",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_stunt_plane",
+      "title": "Spawn Stunt Plane",
+      "categorySlug": "vehicles",
+      "description": "Spawns the aerobatic Stuntplane nearby.",
+      "effect": "Delivers a nimble prop plane for loops and stunts.",
+      "tags": [
+        "plane",
+        "stunt plane",
+        "aircraft",
+        "fly",
+        "flyingtoothpick"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "UP",
+            "L1",
+            "L2",
+            "DOWN",
+            "R1",
+            "L1",
+            "L1",
+            "LEFT",
+            "LEFT",
+            "CROSS",
+            "TRIANGLE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "UP",
+            "LB",
+            "LT",
+            "DOWN",
+            "RB",
+            "LB",
+            "LB",
+            "LEFT",
+            "LEFT",
+            "A",
+            "Y"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "F",
+            "L",
+            "Y",
+            "I",
+            "N",
+            "G",
+            "T",
+            "O",
+            "O",
+            "T",
+            "H",
+            "P",
+            "I",
+            "C",
+            "K"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_vortex",
+      "title": "Spawn Vortex Hovercraft",
+      "categorySlug": "vehicles",
+      "description": "Spawns the amphibious Vortex hovercraft.",
+      "effect": "Glides effortlessly across land and water.",
+      "tags": [
+        "vortex",
+        "hovercraft",
+        "boat",
+        "water",
+        "kgggdkp"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "TRIANGLE",
+            "TRIANGLE",
+            "SQUARE",
+            "CIRCLE",
+            "CROSS",
+            "L1",
+            "L2",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "Y",
+            "Y",
+            "X",
+            "B",
+            "A",
+            "LB",
+            "LT",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "K",
+            "G",
+            "G",
+            "G",
+            "D",
+            "K",
+            "P"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_fast_game",
+      "title": "Speed Up Gameplay",
+      "categorySlug": "world",
+      "description": "Accelerates all world speed and motion.",
+      "effect": "Fast-forward driving, running, and combat.",
+      "tags": [
+        "fast",
+        "speed",
+        "time",
+        "speeditup"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "TRIANGLE",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "L2",
+            "L1",
+            "SQUARE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "Y",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LT",
+            "LB",
+            "X"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "S",
+            "P",
+            "E",
+            "E",
+            "D",
+            "I",
+            "T",
+            "U",
+            "P"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_slow_game",
+      "title": "Slow Motion Gameplay",
+      "categorySlug": "world",
+      "description": "Slows down the entire game world.",
+      "effect": "Cinematic slow-motion action.",
+      "tags": [
+        "slow",
+        "slowmo",
+        "time",
+        "slowitdown"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "TRIANGLE",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "SQUARE",
+            "R2",
+            "R1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "Y",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "X",
+            "RT",
+            "RB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "S",
+            "L",
+            "O",
+            "W",
+            "I",
+            "T",
+            "D",
+            "O",
+            "W",
+            "N"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_invisible_cars",
+      "title": "Invisible Cars",
+      "categorySlug": "vehicles",
+      "description": "Makes vehicle bodies invisible leaving only wheels.",
+      "effect": "Hilarious floating-wheel traffic across the city.",
+      "tags": [
+        "invisible",
+        "cars",
+        "funny",
+        "wheelsonlyplease"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "TRIANGLE",
+            "L1",
+            "TRIANGLE",
+            "R2",
+            "SQUARE",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "Y",
+            "LB",
+            "Y",
+            "RT",
+            "X",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "W",
+            "H",
+            "E",
+            "E",
+            "L",
+            "S",
+            "O",
+            "N",
+            "L",
+            "Y",
+            "P",
+            "L",
+            "E",
+            "A",
+            "S",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_pink_traffic",
+      "title": "Pink Traffic",
+      "categorySlug": "world",
+      "description": "Paints all cars bright pink.",
+      "effect": "Every vehicle turns pink.",
+      "tags": [
+        "pink",
+        "cars",
+        "traffic",
+        "funny",
+        "llqpfbn"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "L1",
+            "DOWN",
+            "L2",
+            "LEFT",
+            "CROSS",
+            "R1",
+            "L1",
+            "RIGHT",
+            "CIRCLE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "LB",
+            "DOWN",
+            "LT",
+            "LEFT",
+            "A",
+            "RB",
+            "LB",
+            "RIGHT",
+            "B"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "L",
+            "L",
+            "Q",
+            "P",
+            "F",
+            "B",
+            "N"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_max_sex_appeal",
+      "title": "Max Sex Appeal",
+      "categorySlug": "player",
+      "description": "Sets CJ sex appeal stat to 100%.",
+      "effect": "Maximizes attractiveness stat.",
+      "tags": [
+        "sex appeal",
+        "stats",
+        "helloladies"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "H",
+            "E",
+            "L",
+            "L",
+            "O",
+            "L",
+            "A",
+            "D",
+            "I",
+            "E",
+            "S"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_skinny",
+      "title": "Skinny CJ (Min Muscle & Fat)",
+      "categorySlug": "player",
+      "description": "Resets muscle and fat stats to zero.",
+      "effect": "Makes CJ completely lean.",
+      "tags": [
+        "skinny",
+        "thin",
+        "stats",
+        "kvgyzqk"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "K",
+            "V",
+            "G",
+            "Y",
+            "Z",
+            "Q",
+            "K"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    },
+    {
+      "id": "gta_sa_suicide",
+      "title": "Commit Suicide",
+      "categorySlug": "player",
+      "description": "Instantly respawns at the nearest hospital.",
+      "effect": "Useful shortcut if stuck.",
+      "tags": [
+        "suicide",
+        "die",
+        "wasted",
+        "goodbyecruelworld"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "SuperCheats",
+        "Eurogamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "G",
+            "O",
+            "O",
+            "D",
+            "B",
+            "Y",
+            "E",
+            "C",
+            "R",
+            "U",
+            "E",
+            "L",
+            "W",
+            "O",
+            "R",
+            "L",
+            "D"
+          ],
+          "activationInstructions": "Type directly during gameplay (no console needed)."
+        }
+      ]
+    }
+  ]
+}

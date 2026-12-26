@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cheatly — GTA Cheat Companion by KALIOS STUDIO</title>
+  <meta name="description" content="207+ cheats across 6 GTA titles with real DualSense, Xbox, keyboard, and in-game phone prompts. Fast search and compatible platform switching." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("cheatly_theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Cheatly home">
+        <img class="brand-icon" src="assets/icon.png" alt="Cheatly logo" />
+        <span>Cheatly</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link is-active" href="#explorer" id="navCheats">Cheats</a>
+        <a class="nav-link" href="privacy.html">Privacy Policy</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="return-pill header-download" href="https://play.google.com/store/apps/details?id=com.kaliosstudio.cheatly" target="_blank" rel="noopener noreferrer" aria-label="Download Cheatly on Google Play">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.609 1.814 13.792 12 3.61 22.186a1.99 1.99 0 0 1-.61-1.44V3.254c0-.56.23-1.07.609-1.44Zm1.16-.752L16.31 7.724 14.5 9.535 4.77 1.062Zm12.46 7.189 2.976 1.72a2.34 2.34 0 0 1 0 4.058l-2.976 1.72-2.02-2.02 2.02-2.02v-.001l-.001-.001-2.019-2.019 2.02-1.437ZM4.77 22.938l9.73-8.473 1.81 1.81L4.77 22.939Z"></path>
+          </svg>
+          <span>Download</span>
+        </a>
+        <button class="platform-chip" type="button" id="platformPickerBtn" aria-label="Switch gaming platform">
+          <img id="headerPlatformIcon" class="mono-icon" src="assets/icons/ic_logo_playstation.svg" alt="" />
+          <span id="headerPlatformLabel">PS5</span>
+        </button>
+        <button class="icon-btn" type="button" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg id="themeIconSun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="themeIconMoon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section with 3D Circular Orbital Carousel -->
+    <section class="hero" aria-label="Featured titles">
+      <div class="hero-rings" aria-hidden="true">
+        <div class="glow"></div>
+        <div class="ring ring-1"><span class="orbit-dot"></span></div>
+        <div class="ring ring-2"><span class="orbit-dot"></span></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="carousel-stage" id="carouselStage" title="Click to spin carousel" aria-label="Rotating GTA titles carousel"></div>
+        <div class="carousel-dots" id="carouselDots" aria-label="Carousel pagination"></div>
+
+        <div class="hero-eyebrow">
+          <img src="assets/icon.png" alt="" />
+          <span>KALIOS STUDIO</span>
+        </div>
+
+        <h1 class="hero-title">Cheatly</h1>
+        <p class="hero-subtitle">207+ cheats across 6 GTA titles.<br />Real controller &amp; keyboard prompts.</p>
+
+        <!-- Live interactive input preview -->
+        <div class="hero-demo" aria-label="Interactive controller prompt preview">
+          <div class="demo-head">
+            <span class="demo-hint" id="demoHint">Invincibility · DualSense</span>
+            <div class="segmented" role="tablist" aria-label="Preview platform">
+              <button class="seg-btn is-active" type="button" data-demo="0" role="tab" aria-selected="true">
+                <img class="active-invert" src="assets/icons/ic_logo_playstation.svg" alt="" />
+                <span>PS5</span>
+              </button>
+              <button class="seg-btn" type="button" data-demo="1" role="tab" aria-selected="false">
+                <img class="mono-icon" src="assets/icons/ic_logo_xbox.svg" alt="" />
+                <span>Xbox</span>
+              </button>
+              <button class="seg-btn" type="button" data-demo="2" role="tab" aria-selected="false">
+                <img class="mono-icon" src="assets/icons/ic_platform_pc.svg" alt="" />
+                <span>PC</span>
+              </button>
+            </div>
+          </div>
+          <div class="demo-tray" id="demoTray"></div>
+        </div>
+
+        <div class="hero-cta-row">
+          <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.kaliosstudio.cheatly" target="_blank" rel="noopener noreferrer">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M3.609 1.814 13.792 12 3.61 22.186a1.99 1.99 0 0 1-.61-1.44V3.254c0-.56.23-1.07.609-1.44Zm1.16-.752L16.31 7.724 14.5 9.535 4.77 1.062Zm12.46 7.189 2.976 1.72a2.34 2.34 0 0 1 0 4.058l-2.976 1.72-2.02-2.02 2.02-2.02v-.001l-.001-.001-2.019-2.019 2.02-1.437ZM4.77 22.938l9.73-8.473 1.81 1.81L4.77 22.939Z"></path>
+            </svg>
+            <span>Download on Google Play</span>
+          </a>
+          <a class="btn-ghost" href="#explorer">Browse Cheats</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cheat Explorer -->
+    <section class="explorer" id="explorer" aria-label="Cheat browser">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" id="gameEyebrow">Game Library</p>
+            <h2 class="section-title" id="gameTitle">Choose a title</h2>
+          </div>
+        </div>
+
+        <div class="games-rail" id="gamesRail" role="tablist" aria-label="Select GTA title"></div>
+
+        <div class="toolbar">
+          <div class="search-row">
+            <div class="search-box">
+              <span class="search-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                </svg>
+              </span>
+              <label for="searchInput" class="sr-only">Search cheats</label>
+              <input
+                id="searchInput"
+                class="search-input"
+                type="search"
+                placeholder='Try "no police", "5 stars", "god mode", "tank"...'
+                autocomplete="off"
+              />
+              <button class="search-clear" id="searchClear" type="button" aria-label="Clear search">&times;</button>
+            </div>
+
+            <div class="scope-pills">
+              <button class="pill" type="button" id="toggleAllGames">All games</button>
+            </div>
+          </div>
+
+          <div class="filters-row">
+            <div class="pills-scroll" id="categoryPills" aria-label="Cheat categories"></div>
+          </div>
+
+          <div class="meta-row" id="recentSearchesRow" style="display:none">
+            <span class="meta-label">Recent</span>
+            <div class="pills-scroll" id="recentSearchesList"></div>
+            <button class="text-action" type="button" id="clearRecentSearches">Clear</button>
+          </div>
+
+          <div class="meta-row">
+            <span class="meta-label">Quick</span>
+            <div class="pills-scroll" id="quickKeywords"></div>
+          </div>
+        </div>
+
+        <div class="recent-strip" id="recentlyViewedSection" style="display:none">
+          <p class="eyebrow" style="margin-bottom:8px">Recently Viewed</p>
+          <div class="recent-items" id="recentlyViewedList"></div>
+        </div>
+
+        <div class="results-bar">
+          <span class="results-count" id="resultsCount">Loading cheat library...</span>
+        </div>
+
+        <div class="cheats-grid" id="cheatsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="#top">
+            <img class="brand-icon" src="assets/icon.png" alt="Cheatly logo" />
+            <span>Cheatly</span>
+          </a>
+          <p>An independent cheat reference for Rockstar Games titles. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#explorer">Cheats</a>
+          <a href="https://play.google.com/store/apps/details?id=com.kaliosstudio.cheatly" target="_blank" rel="noopener noreferrer">Download App</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="#top">Back to top</a>
+        </div>
+      </div>
+
+      <div class="footer-copy">
+        <span>Made by KALIOS STUDIO</span>
+        <span id="footerVersion">Content v3 · Last updated 2026-12-24</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cheat Detail Modal -->
+  <div class="modal-backdrop" id="cheatModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div>
+          <div class="cheat-eyebrow" id="modalEyebrow"></div>
+          <h2 class="modal-title" id="modalTitle"></h2>
+        </div>
+        <button class="icon-btn" type="button" id="closeCheatModal" aria-label="Close detail view">&times;</button>
+      </div>
+
+      <p class="modal-desc" id="modalDesc"></p>
+
+      <div class="pills-scroll" id="modalPlatformTabs" aria-label="Compatible platforms"></div>
+
+      <div class="modal-seq-box" id="modalSequenceBox"></div>
+
+      <div class="modal-actions">
+        <button class="btn-primary" type="button" id="modalCopyBtn">Copy Sequence</button>
+        <button class="btn-ghost" type="button" id="modalShareBtn">Share</button>
+      </div>
+
+      <div class="info-list" id="modalInfoList"></div>
+    </div>
+  </div>
+
+  <!-- Platform Switcher Modal -->
+  <div class="modal-backdrop" id="platformModal" role="dialog" aria-modal="true" aria-labelledby="platformModalTitle">
+    <div class="modal-sheet" style="max-width:440px">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow" id="platformModalGame">Active Game</p>
+          <h2 class="modal-title" id="platformModalTitle" style="font-size:1.3rem">Choose Platform</h2>
+        </div>
+        <button class="icon-btn" type="button" id="closePlatformModal" aria-label="Close platform selector">&times;</button>
+      </div>
+      <div class="platform-list" id="platformModalList"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1353 @@
+{
+  "gameId": "gta_iii",
+  "contentVersion": 3,
+  "cheats": [
+    {
+      "id": "gta_iii_weapons",
+      "title": "All Weapons",
+      "categorySlug": "weapons",
+      "description": "Unlocks Claude's complete Liberty City weapon loadout.",
+      "effect": "Grants every weapon category immediately.",
+      "tags": [
+        "weapons",
+        "guns",
+        "all weapons",
+        "ammo",
+        "gunsgunsguns"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "R2",
+            "L1",
+            "R2",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "RT",
+            "LB",
+            "RT",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "G",
+            "U",
+            "N",
+            "S",
+            "G",
+            "U",
+            "N",
+            "S",
+            "G",
+            "U",
+            "N",
+            "S"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_health",
+      "title": "Full Health",
+      "categorySlug": "player",
+      "description": "Restores health to 100%.",
+      "effect": "Heals Claude completely.",
+      "tags": [
+        "health",
+        "full health",
+        "heal",
+        "gesundheit"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "R2",
+            "L1",
+            "R1",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "RT",
+            "LB",
+            "RB",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "G",
+            "E",
+            "S",
+            "U",
+            "N",
+            "D",
+            "H",
+            "E",
+            "I",
+            "T"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_armor",
+      "title": "Full Armor",
+      "categorySlug": "player",
+      "description": "Refills body armor to maximum.",
+      "effect": "Instant 100% armor bar.",
+      "tags": [
+        "armor",
+        "vest",
+        "tortoise",
+        "shield",
+        "health"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "R2",
+            "L1",
+            "L2",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "RT",
+            "LB",
+            "LT",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "T",
+            "O",
+            "R",
+            "T",
+            "O",
+            "I",
+            "S",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_clear_wanted",
+      "title": "Clear Wanted Level",
+      "categorySlug": "player",
+      "description": "Clears active police wanted stars.",
+      "effect": "Drops wanted level back to zero.",
+      "tags": [
+        "no police",
+        "remove police",
+        "clear police",
+        "no cops",
+        "police",
+        "wanted",
+        "stars",
+        "nopoliceplease"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "R2",
+            "L1",
+            "R2",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "RT",
+            "LB",
+            "RT",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "N",
+            "O",
+            "P",
+            "O",
+            "L",
+            "I",
+            "C",
+            "E",
+            "P",
+            "L",
+            "E",
+            "A",
+            "S",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_raise_wanted",
+      "title": "Raise Wanted Level",
+      "categorySlug": "player",
+      "description": "Adds stars to your active police chase.",
+      "effect": "Increases wanted level immediately.",
+      "tags": [
+        "police",
+        "cops",
+        "wanted",
+        "5 stars",
+        "6 stars",
+        "stars",
+        "morepoliceplease"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "R2",
+            "L1",
+            "R2",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "RT",
+            "LB",
+            "RT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "M",
+            "O",
+            "R",
+            "E",
+            "P",
+            "O",
+            "L",
+            "I",
+            "C",
+            "E",
+            "P",
+            "L",
+            "E",
+            "A",
+            "S",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_money",
+      "title": "$250,000 Cash",
+      "categorySlug": "player",
+      "description": "Grants an instant $250,000 bonus.",
+      "effect": "Adds $250,000 directly to Claude's balance.",
+      "tags": [
+        "money",
+        "cash",
+        "rich",
+        "250k",
+        "ifiwerearichman"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "R2",
+            "L1",
+            "L1",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "RT",
+            "LB",
+            "LB",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "I",
+            "F",
+            "I",
+            "W",
+            "E",
+            "R",
+            "E",
+            "A",
+            "R",
+            "I",
+            "C",
+            "H",
+            "M",
+            "A",
+            "N"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_tank",
+      "title": "Spawn Rhino Tank",
+      "categorySlug": "vehicles",
+      "description": "Drops the armored Rhino tank right in front of you.",
+      "effect": "Spawns Liberty City's unstoppable military tank.",
+      "tags": [
+        "tank",
+        "rhino",
+        "giveusatank",
+        "army",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "CIRCLE",
+            "CIRCLE",
+            "CIRCLE",
+            "CIRCLE",
+            "CIRCLE",
+            "R1",
+            "L2",
+            "L1",
+            "TRIANGLE",
+            "CIRCLE",
+            "TRIANGLE"
+          ],
+          "activationInstructions": "Enter rapidly in an open street."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "RB",
+            "LT",
+            "LB",
+            "Y",
+            "B",
+            "Y"
+          ],
+          "activationInstructions": "Enter rapidly in an open street."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "G",
+            "I",
+            "V",
+            "E",
+            "U",
+            "S",
+            "A",
+            "T",
+            "A",
+            "N",
+            "K"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_destroy_cars",
+      "title": "Destroy All Cars",
+      "categorySlug": "vehicles",
+      "description": "Explodes every nearby vehicle at once.",
+      "effect": "Creates instant chain-reaction explosions across the street.",
+      "tags": [
+        "explode",
+        "destroy",
+        "boom",
+        "cars",
+        "bangbangbang"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "L2",
+            "DOWN",
+            "R1",
+            "LEFT",
+            "LEFT",
+            "R1",
+            "L1",
+            "L2",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "LT",
+            "DOWN",
+            "RB",
+            "LEFT",
+            "LEFT",
+            "RB",
+            "LB",
+            "LT",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "B",
+            "A",
+            "N",
+            "G",
+            "B",
+            "A",
+            "N",
+            "G",
+            "B",
+            "A",
+            "N",
+            "G"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_flying_cars",
+      "title": "Flying Cars",
+      "categorySlug": "vehicles",
+      "description": "Lowers vehicle gravity so cars lift off at speed.",
+      "effect": "Take short flights across bridges and rooftops.",
+      "tags": [
+        "flying cars",
+        "fly",
+        "cars",
+        "chittychittybb",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "R2",
+            "CIRCLE",
+            "R1",
+            "L2",
+            "DOWN",
+            "L1",
+            "R1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "RT",
+            "B",
+            "RB",
+            "LT",
+            "DOWN",
+            "LB",
+            "RB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "C",
+            "H",
+            "I",
+            "T",
+            "T",
+            "Y",
+            "C",
+            "H",
+            "I",
+            "T",
+            "T",
+            "Y",
+            "B",
+            "B"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_slow_mo",
+      "title": "Slow Motion Gameplay",
+      "categorySlug": "world",
+      "description": "Slows down the game world.",
+      "effect": "Creates cinematic slow-motion chases and shootouts.",
+      "tags": [
+        "slow",
+        "slowmo",
+        "time",
+        "boooooring"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "TRIANGLE",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "SQUARE",
+            "R2",
+            "R1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "Y",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "X",
+            "RT",
+            "RB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "B",
+            "O",
+            "O",
+            "O",
+            "O",
+            "R",
+            "I",
+            "N",
+            "G"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_fast_time",
+      "title": "Speed Up Gameplay",
+      "categorySlug": "world",
+      "description": "Accelerates in-game clock and traffic pace.",
+      "effect": "Everything runs dramatically faster.",
+      "tags": [
+        "fast",
+        "time",
+        "speed",
+        "clock",
+        "timeflieswhenyou"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "TRIANGLE",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "L2",
+            "L1",
+            "SQUARE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "Y",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LT",
+            "LB",
+            "X"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "T",
+            "I",
+            "M",
+            "E",
+            "F",
+            "L",
+            "I",
+            "E",
+            "S",
+            "W",
+            "H",
+            "E",
+            "N",
+            "Y",
+            "O",
+            "U"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_peds_weapons",
+      "title": "Pedestrians Have Weapons",
+      "categorySlug": "world",
+      "description": "Arms every pedestrian in Liberty City.",
+      "effect": "All civilians carry firearms and melee weapons.",
+      "tags": [
+        "chaos",
+        "riot",
+        "pedestrians",
+        "weapons",
+        "weaponsforall",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "R2",
+            "CIRCLE",
+            "R1",
+            "L2",
+            "DOWN",
+            "L1",
+            "R1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "RT",
+            "B",
+            "RB",
+            "LT",
+            "DOWN",
+            "LB",
+            "RB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "W",
+            "E",
+            "A",
+            "P",
+            "O",
+            "N",
+            "S",
+            "F",
+            "O",
+            "R",
+            "A",
+            "L",
+            "L"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_weather_clear",
+      "title": "Clear Weather",
+      "categorySlug": "world",
+      "description": "Sets clear skies across Liberty City.",
+      "effect": "Removes rain and fog immediately.",
+      "tags": [
+        "weather",
+        "clear",
+        "sunny",
+        "skisurfer"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "L1",
+            "L2",
+            "R1",
+            "R2",
+            "R2",
+            "R1",
+            "L2",
+            "TRIANGLE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LB",
+            "LT",
+            "RB",
+            "RT",
+            "RT",
+            "RB",
+            "LT",
+            "Y"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_weather_cloudy",
+      "title": "Cloudy Weather",
+      "categorySlug": "world",
+      "description": "Switches to overcast Liberty City clouds.",
+      "effect": "Creates moody grey overcast lighting.",
+      "tags": [
+        "weather",
+        "cloudy",
+        "overcast"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "L1",
+            "L2",
+            "R1",
+            "R2",
+            "R2",
+            "R1",
+            "L2",
+            "SQUARE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LB",
+            "LT",
+            "RB",
+            "RT",
+            "RT",
+            "RB",
+            "LT",
+            "X"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_weather_rain",
+      "title": "Rainy Weather",
+      "categorySlug": "world",
+      "description": "Triggers heavy rainstorm across Liberty City.",
+      "effect": "Wet reflective streets and falling rain.",
+      "tags": [
+        "weather",
+        "rain",
+        "storm"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "L1",
+            "L2",
+            "R1",
+            "R2",
+            "R2",
+            "R1",
+            "L2",
+            "CIRCLE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LB",
+            "LT",
+            "RB",
+            "RT",
+            "RT",
+            "RB",
+            "LT",
+            "B"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_weather_fog",
+      "title": "Foggy Weather",
+      "categorySlug": "world",
+      "description": "Blankets Liberty City in dense fog.",
+      "effect": "Severely reduces draw distance for eerie atmosphere.",
+      "tags": [
+        "weather",
+        "fog",
+        "foggy"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "L1",
+            "L2",
+            "R1",
+            "R2",
+            "R2",
+            "R1",
+            "L2",
+            "CROSS"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LB",
+            "LT",
+            "RB",
+            "RT",
+            "RT",
+            "RB",
+            "LT",
+            "A"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_peds_riot",
+      "title": "Pedestrians Riot",
+      "categorySlug": "world",
+      "description": "Causes civilians to fight one another across the city.",
+      "effect": "Starts a city-wide riot.",
+      "tags": [
+        "riot",
+        "chaos",
+        "crazy",
+        "pedestrians",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "SQUARE",
+            "TRIANGLE",
+            "L1",
+            "R1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "X",
+            "Y",
+            "LB",
+            "RB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_iii_peds_attack",
+      "title": "Pedestrians Attack You",
+      "categorySlug": "world",
+      "description": "Every nearby NPC becomes hostile toward Claude.",
+      "effect": "Pedestrians relentlessly chase and attack you.",
+      "tags": [
+        "attack",
+        "chaos",
+        "crazy",
+        "pedestrians",
+        "nobodylikesme"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "CROSS",
+            "TRIANGLE",
+            "R1",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "A",
+            "Y",
+            "RB",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        }
+      ]
+    }
+  ]
+}

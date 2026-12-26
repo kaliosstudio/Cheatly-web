@@ -1,0 +1,228 @@
+{
+  "contentVersion": 3,
+  "lastUpdated": "2026-12-24",
+  "datasetFiles": [
+    "gta_vi.json",
+    "gta_v.json",
+    "gta_san_andreas.json",
+    "gta_vice_city.json",
+    "gta_iv.json",
+    "gta_iii.json"
+  ],
+  "games": [
+    {
+      "id": "gta_vi",
+      "title": "GTA VI",
+      "shortTitle": "GTA VI",
+      "description": "Leonida & Vice City. Story-locked progress cheats entered via the phone shortcut.",
+      "releaseYear": 2026,
+      "releaseStatus": "RELEASED",
+      "artworkReference": "artwork_gta_vi",
+      "contentVersion": 3,
+      "isAvailable": true,
+      "sortOrder": 1,
+      "priority": "P0"
+    },
+    {
+      "id": "gta_v",
+      "title": "GTA V",
+      "shortTitle": "GTA V",
+      "description": "Los Santos & Blaine County. Controller combos, PC console words, and 1-999 phone codes.",
+      "releaseYear": 2013,
+      "releaseStatus": "RELEASED",
+      "artworkReference": "artwork_gta_v",
+      "contentVersion": 3,
+      "isAvailable": true,
+      "sortOrder": 2,
+      "priority": "P0"
+    },
+    {
+      "id": "gta_san_andreas",
+      "title": "GTA San Andreas",
+      "shortTitle": "San Andreas",
+      "description": "The iconic 1992 West Coast sandbox with classic button combos and PC codes.",
+      "releaseYear": 2004,
+      "releaseStatus": "CLASSIC",
+      "artworkReference": "artwork_gta_sa",
+      "contentVersion": 3,
+      "isAvailable": true,
+      "sortOrder": 3,
+      "priority": "P1"
+    },
+    {
+      "id": "gta_vice_city",
+      "title": "GTA Vice City",
+      "shortTitle": "Vice City",
+      "description": "Neon-lit 1986 classics including Panzer spawns, full armor, and chaos codes.",
+      "releaseYear": 2002,
+      "releaseStatus": "CLASSIC",
+      "artworkReference": "artwork_gta_vc",
+      "contentVersion": 3,
+      "isAvailable": true,
+      "sortOrder": 4,
+      "priority": "P1"
+    },
+    {
+      "id": "gta_iv",
+      "title": "GTA IV",
+      "shortTitle": "GTA IV",
+      "description": "Liberty City cell-phone cheat numbers compatible across console and PC editions.",
+      "releaseYear": 2008,
+      "releaseStatus": "CLASSIC",
+      "artworkReference": "artwork_gta_iv",
+      "contentVersion": 3,
+      "isAvailable": true,
+      "sortOrder": 5,
+      "priority": "P1"
+    },
+    {
+      "id": "gta_iii",
+      "title": "GTA III",
+      "shortTitle": "GTA III",
+      "description": "The foundational 3D Liberty City classic with streamlined controller and PC codes.",
+      "releaseYear": 2001,
+      "releaseStatus": "CLASSIC",
+      "artworkReference": "artwork_gta_iii",
+      "contentVersion": 3,
+      "isAvailable": true,
+      "sortOrder": 6,
+      "priority": "P2"
+    }
+  ],
+  "platforms": [
+    {
+      "id": "playstation_5",
+      "name": "PlayStation 5",
+      "shortName": "PS5",
+      "family": "PLAYSTATION",
+      "platformIcon": "ps",
+      "generation": "Current Gen",
+      "sortOrder": 1
+    },
+    {
+      "id": "playstation_4",
+      "name": "PlayStation 4",
+      "shortName": "PS4",
+      "family": "PLAYSTATION",
+      "platformIcon": "ps",
+      "generation": "PS4 / DualShock 4",
+      "sortOrder": 2
+    },
+    {
+      "id": "playstation_3",
+      "name": "PlayStation 3",
+      "shortName": "PS3",
+      "family": "PLAYSTATION",
+      "platformIcon": "ps",
+      "generation": "PS3 / DualShock 3",
+      "sortOrder": 3
+    },
+    {
+      "id": "xbox_series",
+      "name": "Xbox Series X|S",
+      "shortName": "XSX",
+      "family": "XBOX",
+      "platformIcon": "xbox",
+      "generation": "Current Gen",
+      "sortOrder": 4
+    },
+    {
+      "id": "xbox_one",
+      "name": "Xbox One",
+      "shortName": "XB1",
+      "family": "XBOX",
+      "platformIcon": "xbox",
+      "generation": "Xbox One",
+      "sortOrder": 5
+    },
+    {
+      "id": "xbox_360",
+      "name": "Xbox 360",
+      "shortName": "360",
+      "family": "XBOX",
+      "platformIcon": "xbox",
+      "generation": "Xbox 360",
+      "sortOrder": 6
+    },
+    {
+      "id": "pc",
+      "name": "PC",
+      "shortName": "PC",
+      "family": "PC",
+      "platformIcon": "pc",
+      "generation": "Keyboard / Pad / Phone",
+      "sortOrder": 7
+    }
+  ],
+  "gamePlatforms": [
+    { "gameId": "gta_vi", "platformId": "playstation_5", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_vi", "platformId": "xbox_series", "supportedInputTypes": ["CONTROLLER"] },
+
+    { "gameId": "gta_v", "platformId": "playstation_5", "supportedInputTypes": ["CONTROLLER", "PHONE"] },
+    { "gameId": "gta_v", "platformId": "playstation_4", "supportedInputTypes": ["CONTROLLER", "PHONE"] },
+    { "gameId": "gta_v", "platformId": "playstation_3", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_v", "platformId": "xbox_series", "supportedInputTypes": ["CONTROLLER", "PHONE"] },
+    { "gameId": "gta_v", "platformId": "xbox_one", "supportedInputTypes": ["CONTROLLER", "PHONE"] },
+    { "gameId": "gta_v", "platformId": "xbox_360", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_v", "platformId": "pc", "supportedInputTypes": ["KEYBOARD", "PHONE"] },
+
+    { "gameId": "gta_san_andreas", "platformId": "playstation_5", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_san_andreas", "platformId": "playstation_4", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_san_andreas", "platformId": "playstation_3", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_san_andreas", "platformId": "xbox_series", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_san_andreas", "platformId": "xbox_one", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_san_andreas", "platformId": "xbox_360", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_san_andreas", "platformId": "pc", "supportedInputTypes": ["KEYBOARD"] },
+
+    { "gameId": "gta_vice_city", "platformId": "playstation_5", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_vice_city", "platformId": "playstation_4", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_vice_city", "platformId": "xbox_series", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_vice_city", "platformId": "xbox_one", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_vice_city", "platformId": "pc", "supportedInputTypes": ["KEYBOARD"] },
+
+    { "gameId": "gta_iv", "platformId": "playstation_3", "supportedInputTypes": ["PHONE"] },
+    { "gameId": "gta_iv", "platformId": "xbox_series", "supportedInputTypes": ["PHONE"] },
+    { "gameId": "gta_iv", "platformId": "xbox_one", "supportedInputTypes": ["PHONE"] },
+    { "gameId": "gta_iv", "platformId": "xbox_360", "supportedInputTypes": ["PHONE"] },
+    { "gameId": "gta_iv", "platformId": "pc", "supportedInputTypes": ["PHONE"] },
+
+    { "gameId": "gta_iii", "platformId": "playstation_5", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_iii", "platformId": "playstation_4", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_iii", "platformId": "xbox_series", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_iii", "platformId": "xbox_one", "supportedInputTypes": ["CONTROLLER"] },
+    { "gameId": "gta_iii", "platformId": "pc", "supportedInputTypes": ["KEYBOARD"] }
+  ],
+  "categories": [
+    { "id": "gta_vi_player", "gameId": "gta_vi", "slug": "player", "name": "Player", "description": "Cash, armor, focus, heat & status", "icon": "player", "sortOrder": 1 },
+    { "id": "gta_vi_weapons", "gameId": "gta_vi", "slug": "weapons", "name": "Weapons", "description": "Ammo, reload & combat modifiers", "icon": "weapons", "sortOrder": 2 },
+    { "id": "gta_vi_vehicles", "gameId": "gta_vi", "slug": "vehicles", "name": "Vehicles", "description": "Spawns, repairs & nitrous", "icon": "vehicles", "sortOrder": 3 },
+    { "id": "gta_vi_world", "gameId": "gta_vi", "slug": "world", "name": "World", "description": "Weather, atmosphere & chaos", "icon": "world", "sortOrder": 4 },
+    { "id": "gta_vi_filters", "gameId": "gta_vi", "slug": "filters", "name": "Filters", "description": "16 visual screen filters & shaders", "icon": "misc", "sortOrder": 5 },
+
+    { "id": "gta_v_player", "gameId": "gta_v", "slug": "player", "name": "Player", "description": "Health, invincibility, abilities & wanted", "icon": "player", "sortOrder": 1 },
+    { "id": "gta_v_weapons", "gameId": "gta_v", "slug": "weapons", "name": "Weapons", "description": "Loadouts, explosive & flaming rounds", "icon": "weapons", "sortOrder": 2 },
+    { "id": "gta_v_vehicles", "gameId": "gta_v", "slug": "vehicles", "name": "Vehicles", "description": "Cars, aircraft, bikes & special spawns", "icon": "vehicles", "sortOrder": 3 },
+    { "id": "gta_v_world", "gameId": "gta_v", "slug": "world", "name": "World", "description": "Gravity, weather, slow-mo & traction", "icon": "world", "sortOrder": 4 },
+    { "id": "gta_v_misc", "gameId": "gta_v", "slug": "misc", "name": "Misc & Fun", "description": "Skyfall, drunk mode & movement twists", "icon": "misc", "sortOrder": 5 },
+
+    { "id": "gta_sa_player", "gameId": "gta_san_andreas", "slug": "player", "name": "Player", "description": "Health, armor, cash & wanted level", "icon": "player", "sortOrder": 1 },
+    { "id": "gta_sa_weapons", "gameId": "gta_san_andreas", "slug": "weapons", "name": "Weapons", "description": "Classic weapon tier kits", "icon": "weapons", "sortOrder": 2 },
+    { "id": "gta_sa_vehicles", "gameId": "gta_san_andreas", "slug": "vehicles", "name": "Vehicles", "description": "Jetpack & iconic spawns", "icon": "vehicles", "sortOrder": 3 },
+    { "id": "gta_sa_world", "gameId": "gta_san_andreas", "slug": "world", "name": "World", "description": "Riot & environment effects", "icon": "world", "sortOrder": 4 },
+
+    { "id": "gta_vc_player", "gameId": "gta_vice_city", "slug": "player", "name": "Player", "description": "Health, armor & wanted level", "icon": "player", "sortOrder": 1 },
+    { "id": "gta_vc_weapons", "gameId": "gta_vice_city", "slug": "weapons", "name": "Weapons", "description": "Light, medium & heavy weapon packs", "icon": "weapons", "sortOrder": 2 },
+    { "id": "gta_vc_vehicles", "gameId": "gta_vice_city", "slug": "vehicles", "name": "Vehicles", "description": "Rhino tank, racers & vehicle mayhem", "icon": "vehicles", "sortOrder": 3 },
+    { "id": "gta_vc_world", "gameId": "gta_vice_city", "slug": "world", "name": "World", "description": "Weather, traffic & physics modifiers", "icon": "world", "sortOrder": 4 },
+
+    { "id": "gta_iv_player", "gameId": "gta_iv", "slug": "player", "name": "Player", "description": "Dial codes for health, armor & police", "icon": "player", "sortOrder": 1 },
+    { "id": "gta_iv_weapons", "gameId": "gta_iv", "slug": "weapons", "name": "Weapons", "description": "Tier 1 & Tier 2 weapon sets", "icon": "weapons", "sortOrder": 2 },
+    { "id": "gta_iv_vehicles", "gameId": "gta_iv", "slug": "vehicles", "name": "Vehicles", "description": "Supercars, bikes, boats & helicopter", "icon": "vehicles", "sortOrder": 3 },
+    { "id": "gta_iv_world", "gameId": "gta_iv", "slug": "world", "name": "World", "description": "Weather cycle dial code", "icon": "world", "sortOrder": 4 },
+
+    { "id": "gta_iii_player", "gameId": "gta_iii", "slug": "player", "name": "Player", "description": "Health, armor, cash & police", "icon": "player", "sortOrder": 1 },
+    { "id": "gta_iii_weapons", "gameId": "gta_iii", "slug": "weapons", "name": "Weapons", "description": "Full arsenal unlock", "icon": "weapons", "sortOrder": 2 },
+    { "id": "gta_iii_vehicles", "gameId": "gta_iii", "slug": "vehicles", "name": "Vehicles", "description": "Tank, flying & destroy all cars", "icon": "vehicles", "sortOrder": 3 },
+    { "id": "gta_iii_world", "gameId": "gta_iii", "slug": "world", "name": "World", "description": "Weather, time & pedestrian chaos", "icon": "world", "sortOrder": 4 }
+  ]
+}

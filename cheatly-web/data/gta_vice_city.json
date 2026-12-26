@@ -1,0 +1,2970 @@
+{
+  "gameId": "gta_vice_city",
+  "contentVersion": 3,
+  "cheats": [
+    {
+      "id": "gta_vc_aspirine",
+      "title": "Full Health",
+      "categorySlug": "player",
+      "description": "Restores Tommy Vercetti's health and repairs your vehicle.",
+      "effect": "Sets health to maximum and clears damage on your current ride.",
+      "tags": [
+        "health",
+        "full health",
+        "heal",
+        "aspirine",
+        "repair"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R2",
+            "L1",
+            "CIRCLE",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RT",
+            "LB",
+            "B",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "A",
+            "S",
+            "P",
+            "I",
+            "R",
+            "I",
+            "N",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_armor",
+      "title": "Full Armor",
+      "categorySlug": "player",
+      "description": "Refills Tommy's body armor to maximum.",
+      "effect": "Instant 100% armor bar.",
+      "tags": [
+        "armor",
+        "vest",
+        "preciousprotection",
+        "shield",
+        "health"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R2",
+            "L1",
+            "CROSS",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RT",
+            "LB",
+            "A",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "P",
+            "R",
+            "E",
+            "C",
+            "I",
+            "O",
+            "U",
+            "S",
+            "P",
+            "R",
+            "O",
+            "T",
+            "E",
+            "C",
+            "T",
+            "I",
+            "O",
+            "N"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_clear_wanted",
+      "title": "Clear Wanted Level",
+      "categorySlug": "player",
+      "description": "Removes all police stars.",
+      "effect": "Instantly drops your wanted level to zero.",
+      "tags": [
+        "no police",
+        "remove police",
+        "clear police",
+        "no cops",
+        "police",
+        "wanted",
+        "stars",
+        "leavemealone"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R1",
+            "CIRCLE",
+            "R2",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RB",
+            "B",
+            "RT",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "L",
+            "E",
+            "A",
+            "V",
+            "E",
+            "M",
+            "E",
+            "A",
+            "L",
+            "O",
+            "N",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_raise_wanted",
+      "title": "Raise Wanted Level",
+      "categorySlug": "player",
+      "description": "Increases your active police wanted level.",
+      "effect": "Adds +2 stars to escalate police pursuit.",
+      "tags": [
+        "police",
+        "cops",
+        "wanted",
+        "5 stars",
+        "6 stars",
+        "stars",
+        "raise wanted",
+        "youwonttakemealive"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R1",
+            "CIRCLE",
+            "R2",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RB",
+            "B",
+            "RT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "Y",
+            "O",
+            "U",
+            "W",
+            "O",
+            "N",
+            "T",
+            "T",
+            "A",
+            "K",
+            "E",
+            "M",
+            "E",
+            "A",
+            "L",
+            "I",
+            "V",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_weapons_1",
+      "title": "Weapon Set 1 (Light)",
+      "categorySlug": "weapons",
+      "description": "Grants Tommy's starter street weapon kit.",
+      "effect": "Unlocks light melee, pistol, shotgun, SMG, rifle, and throwables.",
+      "tags": [
+        "weapons",
+        "guns",
+        "ammo",
+        "loadout",
+        "thugstools",
+        "tier 1"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R2",
+            "L1",
+            "R2",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RT",
+            "LB",
+            "RT",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "T",
+            "H",
+            "U",
+            "G",
+            "S",
+            "T",
+            "O",
+            "O",
+            "L",
+            "S"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_weapons_2",
+      "title": "Weapon Set 2 (Medium)",
+      "categorySlug": "weapons",
+      "description": "Grants the balanced medium weapon loadout.",
+      "effect": "Unlocks katana, Python revolver, stubby shotgun, Ingram, M4, sniper, and grenades.",
+      "tags": [
+        "weapons",
+        "guns",
+        "ammo",
+        "professionaltools",
+        "tier 2"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R2",
+            "L1",
+            "R2",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "DOWN",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RT",
+            "LB",
+            "RT",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "DOWN",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "P",
+            "R",
+            "O",
+            "F",
+            "E",
+            "S",
+            "S",
+            "I",
+            "O",
+            "N",
+            "A",
+            "L",
+            "T",
+            "O",
+            "O",
+            "L",
+            "S"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_weapons_3",
+      "title": "Weapon Set 3 (Heavy)",
+      "categorySlug": "weapons",
+      "description": "Grants heavy firepower including minigun and chainsaw.",
+      "effect": "Unlocks Vice City's deadliest heavy arsenal.",
+      "tags": [
+        "weapons",
+        "guns",
+        "minigun",
+        "chainsaw",
+        "heavy",
+        "nuttertools",
+        "tier 3"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R2",
+            "L1",
+            "R2",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RT",
+            "LB",
+            "RT",
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "N",
+            "U",
+            "T",
+            "T",
+            "E",
+            "R",
+            "T",
+            "O",
+            "O",
+            "L",
+            "S"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_panzer",
+      "title": "Spawn Rhino Tank",
+      "categorySlug": "vehicles",
+      "description": "Spawns the armored Rhino tank right in front of you.",
+      "effect": "Delivers Vice City's iconic heavy tank.",
+      "tags": [
+        "tank",
+        "rhino",
+        "panzer",
+        "army",
+        "military",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "CIRCLE",
+            "L1",
+            "CIRCLE",
+            "CIRCLE",
+            "CIRCLE",
+            "L1",
+            "L2",
+            "R1",
+            "TRIANGLE",
+            "CIRCLE",
+            "TRIANGLE"
+          ],
+          "activationInstructions": "Enter rapidly in an open street."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "B",
+            "LB",
+            "B",
+            "B",
+            "B",
+            "LB",
+            "LT",
+            "RB",
+            "Y",
+            "B",
+            "Y"
+          ],
+          "activationInstructions": "Enter rapidly in an open street."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "P",
+            "A",
+            "N",
+            "Z",
+            "E",
+            "R"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_bloodring",
+      "title": "Spawn Bloodring Banger",
+      "categorySlug": "vehicles",
+      "description": "Spawns the demolition-derby Bloodring Banger.",
+      "effect": "Delivers the rugged arena race car nearby.",
+      "tags": [
+        "bloodring",
+        "car",
+        "race",
+        "travelinstyle",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "RadioTimes"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "R1",
+            "CIRCLE",
+            "L2",
+            "L2",
+            "CROSS",
+            "R1",
+            "L1",
+            "LEFT",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "RB",
+            "B",
+            "LT",
+            "LT",
+            "A",
+            "RB",
+            "LB",
+            "LEFT",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "T",
+            "R",
+            "A",
+            "V",
+            "E",
+            "L",
+            "I",
+            "N",
+            "S",
+            "T",
+            "Y",
+            "L",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_hotring",
+      "title": "Spawn Hotring Racer",
+      "categorySlug": "vehicles",
+      "description": "Spawns the high-speed stock car Hotring Racer.",
+      "effect": "Delivers a fast track-tuned muscle racer.",
+      "tags": [
+        "hotring",
+        "car",
+        "sports",
+        "fast car",
+        "getthereveryfastindeed",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "RadioTimes"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "CIRCLE",
+            "R2",
+            "RIGHT",
+            "L1",
+            "L2",
+            "CROSS",
+            "CROSS",
+            "SQUARE",
+            "R1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "B",
+            "RT",
+            "RIGHT",
+            "LB",
+            "LT",
+            "A",
+            "A",
+            "X",
+            "RB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "G",
+            "E",
+            "T",
+            "T",
+            "H",
+            "E",
+            "R",
+            "E",
+            "V",
+            "E",
+            "R",
+            "Y",
+            "F",
+            "A",
+            "S",
+            "T",
+            "I",
+            "N",
+            "D",
+            "E",
+            "E",
+            "D"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_sabre",
+      "title": "Spawn Sabre Turbo",
+      "categorySlug": "vehicles",
+      "description": "Spawns the classic Sabre Turbo muscle car.",
+      "effect": "Delivers the roaring stripe-painted muscle coupe.",
+      "tags": [
+        "sabre",
+        "turbo",
+        "muscle car",
+        "car",
+        "gettherefast",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "L2",
+            "DOWN",
+            "L2",
+            "L2",
+            "CROSS",
+            "R1",
+            "L1",
+            "CIRCLE",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "LT",
+            "DOWN",
+            "LT",
+            "LT",
+            "A",
+            "RB",
+            "LB",
+            "B",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "G",
+            "E",
+            "T",
+            "T",
+            "H",
+            "E",
+            "R",
+            "E",
+            "F",
+            "A",
+            "S",
+            "T"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_limo",
+      "title": "Spawn Love Fist Limo",
+      "categorySlug": "vehicles",
+      "description": "Spawns the rock-band stretch limousine.",
+      "effect": "Delivers the iconic Love Fist stretch limo right beside you.",
+      "tags": [
+        "limo",
+        "love fist",
+        "car",
+        "rockandrollcar",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "UP",
+            "L2",
+            "LEFT",
+            "LEFT",
+            "R1",
+            "L1",
+            "CIRCLE",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "UP",
+            "LT",
+            "LEFT",
+            "LEFT",
+            "RB",
+            "LB",
+            "B",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "R",
+            "O",
+            "C",
+            "K",
+            "A",
+            "N",
+            "D",
+            "R",
+            "O",
+            "L",
+            "L",
+            "C",
+            "A",
+            "R"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_caddy",
+      "title": "Spawn Golf Cart (Caddy)",
+      "categorySlug": "vehicles",
+      "description": "Spawns a compact Vice City golf cart.",
+      "effect": "Delivers the nimble Caddy golf cart nearby.",
+      "tags": [
+        "caddy",
+        "golf cart",
+        "betterthanwalking",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "L1",
+            "UP",
+            "R1",
+            "L2",
+            "CROSS",
+            "R1",
+            "L1",
+            "CIRCLE",
+            "CROSS"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "LB",
+            "UP",
+            "RB",
+            "LT",
+            "A",
+            "RB",
+            "LB",
+            "B",
+            "A"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "B",
+            "E",
+            "T",
+            "T",
+            "E",
+            "R",
+            "T",
+            "H",
+            "A",
+            "N",
+            "W",
+            "A",
+            "L",
+            "K",
+            "I",
+            "N",
+            "G"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_bigbang",
+      "title": "Blow Up Nearby Cars",
+      "categorySlug": "vehicles",
+      "description": "Detonates every vehicle in your immediate vicinity.",
+      "effect": "Instantly destroys nearby cars and bikes.",
+      "tags": [
+        "boom",
+        "explode",
+        "cars",
+        "destroy",
+        "bigbang",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "L2",
+            "R1",
+            "L1",
+            "L2",
+            "R2",
+            "SQUARE",
+            "TRIANGLE",
+            "CIRCLE",
+            "TRIANGLE",
+            "L2",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "LT",
+            "RB",
+            "LB",
+            "LT",
+            "RT",
+            "X",
+            "Y",
+            "B",
+            "Y",
+            "LT",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "B",
+            "I",
+            "G",
+            "B",
+            "A",
+            "N",
+            "G"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_cars_fly",
+      "title": "Flying Cars",
+      "categorySlug": "world",
+      "description": "Allows cars to lift off and glide through the Vice City skyline.",
+      "effect": "Lowers gravity on fast-moving vehicles so they take flight.",
+      "tags": [
+        "flying cars",
+        "cars fly",
+        "fly",
+        "comeflywithme",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "R2",
+            "CIRCLE",
+            "R1",
+            "L2",
+            "DOWN",
+            "L1",
+            "R1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "RT",
+            "B",
+            "RB",
+            "LT",
+            "DOWN",
+            "LB",
+            "RB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "C",
+            "O",
+            "M",
+            "E",
+            "F",
+            "L",
+            "Y",
+            "W",
+            "I",
+            "T",
+            "H",
+            "M",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_seaways",
+      "title": "Drive Cars On Water",
+      "categorySlug": "world",
+      "description": "Turns every car into an amphibious water skimmer.",
+      "effect": "Cars float and drive right across Vice City's ocean.",
+      "tags": [
+        "water",
+        "boat",
+        "drive on water",
+        "seaways",
+        "cars"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "R2",
+            "CIRCLE",
+            "R1",
+            "L2",
+            "SQUARE",
+            "R1",
+            "R2"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "RT",
+            "B",
+            "RB",
+            "LT",
+            "X",
+            "RB",
+            "RT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "S",
+            "E",
+            "A",
+            "W",
+            "A",
+            "Y",
+            "S"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_sunny",
+      "title": "Sunny Weather",
+      "categorySlug": "world",
+      "description": "Clears Vice City skies to bright sunny weather.",
+      "effect": "Switches immediately to clear coastal sunshine.",
+      "tags": [
+        "weather",
+        "sunny",
+        "clear",
+        "sun",
+        "alovelyday"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "RadioTimes"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "CROSS",
+            "L1",
+            "L1",
+            "L2",
+            "L2",
+            "L2",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "A",
+            "LB",
+            "LB",
+            "LT",
+            "LT",
+            "LT",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "A",
+            "L",
+            "O",
+            "V",
+            "E",
+            "L",
+            "Y",
+            "D",
+            "A",
+            "Y"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_rainy",
+      "title": "Rainy Weather",
+      "categorySlug": "world",
+      "description": "Brings heavy rain across Vice City.",
+      "effect": "Switches weather to moody rainstorm.",
+      "tags": [
+        "weather",
+        "rain",
+        "storm",
+        "catsanddogs"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "CROSS",
+            "L1",
+            "L1",
+            "L2",
+            "L2",
+            "L2",
+            "CIRCLE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "A",
+            "LB",
+            "LB",
+            "LT",
+            "LT",
+            "LT",
+            "B"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "C",
+            "A",
+            "T",
+            "S",
+            "A",
+            "N",
+            "D",
+            "D",
+            "O",
+            "G",
+            "S"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_fast_clock",
+      "title": "Speed Up Time",
+      "categorySlug": "world",
+      "description": "Accelerates the in-game clock dramatically.",
+      "effect": "Day and night cycle rapidly.",
+      "tags": [
+        "time",
+        "fast",
+        "clock",
+        "lifeispassingmeby"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "RadioTimes"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "CIRCLE",
+            "L1",
+            "SQUARE",
+            "L1",
+            "SQUARE",
+            "SQUARE",
+            "SQUARE",
+            "L1",
+            "TRIANGLE",
+            "CIRCLE",
+            "TRIANGLE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "B",
+            "LB",
+            "X",
+            "LB",
+            "X",
+            "X",
+            "X",
+            "LB",
+            "Y",
+            "B",
+            "Y"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "L",
+            "I",
+            "F",
+            "E",
+            "I",
+            "S",
+            "P",
+            "A",
+            "S",
+            "S",
+            "I",
+            "N",
+            "G",
+            "M",
+            "E",
+            "B",
+            "Y"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_pink_cars",
+      "title": "All Cars Pink",
+      "categorySlug": "world",
+      "description": "Repaints all traffic bright Vice City pink.",
+      "effect": "Turns every car on the street pink.",
+      "tags": [
+        "pink",
+        "cars",
+        "funny",
+        "ahairdresserscar"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "L1",
+            "DOWN",
+            "L2",
+            "LEFT",
+            "CROSS",
+            "R1",
+            "L1",
+            "RIGHT",
+            "CIRCLE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "LB",
+            "DOWN",
+            "LT",
+            "LEFT",
+            "A",
+            "RB",
+            "LB",
+            "RIGHT",
+            "B"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "A",
+            "H",
+            "A",
+            "I",
+            "R",
+            "D",
+            "R",
+            "E",
+            "S",
+            "S",
+            "E",
+            "R",
+            "S",
+            "C",
+            "A",
+            "R"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_trashmaster",
+      "title": "Spawn Trashmaster",
+      "categorySlug": "vehicles",
+      "description": "Spawns a heavy garbage truck.",
+      "effect": "Delivers a durable Trashmaster nearby.",
+      "tags": [
+        "trashmaster",
+        "truck",
+        "rubbishcar",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "R1",
+            "CIRCLE",
+            "R1",
+            "LEFT",
+            "LEFT",
+            "R1",
+            "L1",
+            "CIRCLE",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "RB",
+            "B",
+            "RB",
+            "LEFT",
+            "LEFT",
+            "RB",
+            "LB",
+            "B",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "R",
+            "U",
+            "B",
+            "B",
+            "I",
+            "S",
+            "H",
+            "C",
+            "A",
+            "R"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_hearse",
+      "title": "Spawn Romero Hearse",
+      "categorySlug": "vehicles",
+      "description": "Spawns Romero funeral hearse.",
+      "effect": "Delivers the eerie classic black hearse.",
+      "tags": [
+        "hearse",
+        "romero",
+        "car",
+        "thelastride",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "R2",
+            "DOWN",
+            "R1",
+            "L2",
+            "LEFT",
+            "R1",
+            "L1",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "RT",
+            "DOWN",
+            "RB",
+            "LT",
+            "LEFT",
+            "RB",
+            "LB",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "T",
+            "H",
+            "E",
+            "L",
+            "A",
+            "S",
+            "T",
+            "R",
+            "I",
+            "D",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_perfect_handling",
+      "title": "Perfect Handling & Hop",
+      "categorySlug": "vehicles",
+      "description": "Sharp grip and press horn/L3 to hop vehicles.",
+      "effect": "Gives cars unreal cornering and jump ability.",
+      "tags": [
+        "handling",
+        "grip",
+        "jump",
+        "car",
+        "gripiseverything"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "L1",
+            "R2",
+            "L1",
+            "LEFT",
+            "R1",
+            "R1",
+            "TRIANGLE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "LB",
+            "RT",
+            "LB",
+            "LEFT",
+            "RB",
+            "RB",
+            "Y"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "G",
+            "R",
+            "I",
+            "P",
+            "I",
+            "S",
+            "E",
+            "V",
+            "E",
+            "R",
+            "Y",
+            "T",
+            "H",
+            "I",
+            "N",
+            "G"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_black_cars",
+      "title": "All Cars Black",
+      "categorySlug": "world",
+      "description": "Turns every vehicle glossy black.",
+      "effect": "Repaints all traffic dark noir black.",
+      "tags": [
+        "black",
+        "cars",
+        "iwantitpaintedblack"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "L2",
+            "UP",
+            "R1",
+            "LEFT",
+            "CROSS",
+            "R1",
+            "L1",
+            "LEFT",
+            "CIRCLE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "LT",
+            "UP",
+            "RB",
+            "LEFT",
+            "A",
+            "RB",
+            "LB",
+            "LEFT",
+            "B"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "I",
+            "W",
+            "A",
+            "N",
+            "T",
+            "I",
+            "T",
+            "P",
+            "A",
+            "I",
+            "N",
+            "T",
+            "E",
+            "D",
+            "B",
+            "L",
+            "A",
+            "C",
+            "K"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_aggressive_drivers",
+      "title": "Aggressive Drivers",
+      "categorySlug": "world",
+      "description": "AI traffic drives recklessly and aggressively.",
+      "effect": "Creates chaotic high-speed street traffic.",
+      "tags": [
+        "aggressive",
+        "traffic",
+        "crazy",
+        "miamitraffic"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "CIRCLE",
+            "R1",
+            "L2",
+            "LEFT",
+            "R1",
+            "L1",
+            "R2",
+            "L2"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "B",
+            "RB",
+            "LT",
+            "LEFT",
+            "RB",
+            "LB",
+            "RT",
+            "LT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "M",
+            "I",
+            "A",
+            "M",
+            "I",
+            "T",
+            "R",
+            "A",
+            "F",
+            "F",
+            "I",
+            "C"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_green_lights",
+      "title": "All Traffic Lights Green",
+      "categorySlug": "world",
+      "description": "Turns every intersection signal permanently green.",
+      "effect": "Zero red lights across Vice City.",
+      "tags": [
+        "green",
+        "lights",
+        "traffic",
+        "greenlight"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "R1",
+            "UP",
+            "L2",
+            "L2",
+            "LEFT",
+            "R1",
+            "L1",
+            "R1",
+            "R1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "RB",
+            "UP",
+            "LT",
+            "LT",
+            "LEFT",
+            "RB",
+            "LB",
+            "RB",
+            "RB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "G",
+            "R",
+            "E",
+            "E",
+            "N",
+            "L",
+            "I",
+            "G",
+            "H",
+            "T"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_extra_sunny",
+      "title": "Extra Sunny Weather",
+      "categorySlug": "world",
+      "description": "Brightest sunlit Vice City sky.",
+      "effect": "Maximum sunshine visibility.",
+      "tags": [
+        "weather",
+        "sunny",
+        "sun",
+        "apleasantday"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "CROSS",
+            "L1",
+            "L1",
+            "L2",
+            "L2",
+            "L2",
+            "SQUARE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "A",
+            "LB",
+            "LB",
+            "LT",
+            "LT",
+            "LT",
+            "X"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "A",
+            "P",
+            "L",
+            "E",
+            "A",
+            "S",
+            "A",
+            "N",
+            "T",
+            "D",
+            "A",
+            "Y"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_cloudy",
+      "title": "Cloudy Weather",
+      "categorySlug": "world",
+      "description": "Overcast Vice City skies.",
+      "effect": "Soft cloudy lighting.",
+      "tags": [
+        "weather",
+        "cloudy",
+        "overcast",
+        "abitdrieg"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "CROSS",
+            "L1",
+            "L1",
+            "L2",
+            "L2",
+            "L2",
+            "TRIANGLE"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "A",
+            "LB",
+            "LB",
+            "LT",
+            "LT",
+            "LT",
+            "Y"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "A",
+            "B",
+            "I",
+            "T",
+            "D",
+            "R",
+            "I",
+            "E",
+            "G"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_foggy",
+      "title": "Foggy Weather",
+      "categorySlug": "world",
+      "description": "Heavy coastal fog blankets the city.",
+      "effect": "Dramatically lowers visibility.",
+      "tags": [
+        "weather",
+        "fog",
+        "foggy",
+        "cantseeathing"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "CROSS",
+            "L1",
+            "L1",
+            "L2",
+            "L2",
+            "L2",
+            "CROSS"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "A",
+            "LB",
+            "LB",
+            "LT",
+            "LT",
+            "LT",
+            "A"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "C",
+            "A",
+            "N",
+            "T",
+            "S",
+            "E",
+            "E",
+            "A",
+            "T",
+            "H",
+            "I",
+            "N",
+            "G"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_peds_riot",
+      "title": "Pedestrians Riot",
+      "categorySlug": "world",
+      "description": "Civilians riot and fight each other.",
+      "effect": "Turns all streets into total mayhem.",
+      "tags": [
+        "riot",
+        "chaos",
+        "crazy",
+        "fightfightfight",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "LEFT",
+            "UP",
+            "LEFT",
+            "CROSS",
+            "R2",
+            "R1",
+            "L2",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "LEFT",
+            "UP",
+            "LEFT",
+            "A",
+            "RT",
+            "RB",
+            "LT",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "F",
+            "I",
+            "G",
+            "H",
+            "T",
+            "F",
+            "I",
+            "G",
+            "H",
+            "T",
+            "F",
+            "I",
+            "G",
+            "H",
+            "T"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_peds_weapons",
+      "title": "Pedestrians Have Weapons",
+      "categorySlug": "world",
+      "description": "Arms every NPC in Vice City.",
+      "effect": "All pedestrians carry guns.",
+      "tags": [
+        "weapons",
+        "pedestrians",
+        "chaos",
+        "ourgoddgiven"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "R1",
+            "CROSS",
+            "TRIANGLE",
+            "CROSS",
+            "TRIANGLE",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "RB",
+            "A",
+            "Y",
+            "A",
+            "Y",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "O",
+            "U",
+            "R",
+            "G",
+            "O",
+            "D",
+            "G",
+            "I",
+            "V",
+            "E",
+            "N",
+            "R",
+            "I",
+            "G",
+            "H",
+            "T",
+            "T",
+            "O",
+            "B",
+            "E",
+            "A",
+            "R",
+            "A",
+            "R",
+            "M",
+            "S"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_skin_diaz",
+      "title": "Play as Ricardo Diaz",
+      "categorySlug": "player",
+      "description": "Changes Tommy skin to Ricardo Diaz.",
+      "effect": "Swap character model to the Starfish Island boss.",
+      "tags": [
+        "skin",
+        "outfit",
+        "diaz",
+        "cheatshavebeencracked"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "L1",
+            "L2",
+            "R1",
+            "R2",
+            "DOWN",
+            "L1",
+            "R2",
+            "L2"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LB",
+            "LT",
+            "RB",
+            "RT",
+            "DOWN",
+            "LB",
+            "RT",
+            "LT"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "C",
+            "H",
+            "E",
+            "A",
+            "T",
+            "S",
+            "H",
+            "A",
+            "V",
+            "E",
+            "B",
+            "E",
+            "E",
+            "N",
+            "C",
+            "R",
+            "A",
+            "C",
+            "K",
+            "E",
+            "D"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_skin_lance",
+      "title": "Play as Lance Vance",
+      "categorySlug": "player",
+      "description": "Changes Tommy skin to Lance Vance.",
+      "effect": "Play as Vice City co-star Lance Vance.",
+      "tags": [
+        "skin",
+        "outfit",
+        "lance",
+        "looklikelance"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "L2",
+            "LEFT",
+            "CROSS",
+            "R1",
+            "L1",
+            "CROSS",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "LT",
+            "LEFT",
+            "A",
+            "RB",
+            "LB",
+            "A",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "L",
+            "O",
+            "O",
+            "K",
+            "L",
+            "I",
+            "K",
+            "E",
+            "L",
+            "A",
+            "N",
+            "C",
+            "E"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_skin_ken",
+      "title": "Play as Ken Rosenberg",
+      "categorySlug": "player",
+      "description": "Changes Tommy skin to Ken Rosenberg.",
+      "effect": "Play as the anxious Vice City lawyer.",
+      "tags": [
+        "skin",
+        "outfit",
+        "ken",
+        "mysonisalawyer"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "L1",
+            "UP",
+            "L2",
+            "L1",
+            "RIGHT",
+            "R1",
+            "L1",
+            "CROSS",
+            "R1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "LB",
+            "UP",
+            "LT",
+            "LB",
+            "RIGHT",
+            "RB",
+            "LB",
+            "A",
+            "RB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "M",
+            "Y",
+            "S",
+            "O",
+            "N",
+            "I",
+            "S",
+            "A",
+            "L",
+            "A",
+            "W",
+            "Y",
+            "E",
+            "R"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    },
+    {
+      "id": "gta_vc_skin_mercedes",
+      "title": "Play as Mercedes",
+      "categorySlug": "player",
+      "description": "Changes Tommy skin to Mercedes Cortez.",
+      "effect": "Play as Mercedes.",
+      "tags": [
+        "skin",
+        "outfit",
+        "mercedes",
+        "foxylittlething"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "Turtle Beach"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "L1",
+            "UP",
+            "L1",
+            "RIGHT",
+            "R1",
+            "RIGHT",
+            "CIRCLE",
+            "TRIANGLE",
+            "R1"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "LB",
+            "UP",
+            "LB",
+            "RIGHT",
+            "RB",
+            "RIGHT",
+            "B",
+            "Y",
+            "RB"
+          ],
+          "activationInstructions": "Enter rapidly during gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "F",
+            "O",
+            "X",
+            "Y",
+            "L",
+            "I",
+            "T",
+            "T",
+            "L",
+            "E",
+            "T",
+            "H",
+            "I",
+            "N",
+            "G"
+          ],
+          "activationInstructions": "Type directly during gameplay."
+        }
+      ]
+    }
+  ]
+}

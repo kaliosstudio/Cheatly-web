@@ -1,0 +1,3100 @@
+{
+  "gameId": "gta_v",
+  "contentVersion": 3,
+  "cheats": [
+    {
+      "id": "gta_v_invincibility",
+      "title": "Invincibility",
+      "categorySlug": "player",
+      "description": "Grants complete immunity to damage for five minutes.",
+      "effect": "God Mode for 5 minutes. Re-enter the code after expiration to refresh. Story Mode only.",
+      "notes": "Disables trophies and achievements for the current session.",
+      "tags": [
+        "god mode",
+        "health",
+        "immortal",
+        "painkiller",
+        "invincible"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar",
+        "PC Gamer"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "CROSS",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "R1",
+            "RIGHT",
+            "LEFT",
+            "CROSS",
+            "TRIANGLE"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay without pausing."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "A",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "RB",
+            "RIGHT",
+            "LEFT",
+            "A",
+            "Y"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay without pausing."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "P",
+            "A",
+            "I",
+            "N",
+            "K",
+            "I",
+            "L",
+            "L",
+            "E",
+            "R"
+          ],
+          "activationInstructions": "Press the tilde key (~) to open the console, type PAINKILLER, then press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-7246-545-537"
+          ],
+          "activationInstructions": "Open the in-game phone keypad, dial the number, and press Call."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_max_health_armor",
+      "title": "Max Health & Armor",
+      "categorySlug": "player",
+      "description": "Instantly refills both health and body armor bars.",
+      "effect": "Restores 100% health, 100% armor, and repairs your current vehicle.",
+      "tags": [
+        "health",
+        "armor",
+        "heal",
+        "turtle",
+        "repair"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "RadioTimes",
+        "G2A"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "L1",
+            "TRIANGLE",
+            "R2",
+            "CROSS",
+            "SQUARE",
+            "CIRCLE",
+            "RIGHT",
+            "SQUARE",
+            "L1",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "LB",
+            "Y",
+            "RT",
+            "A",
+            "X",
+            "B",
+            "RIGHT",
+            "X",
+            "LB",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "T",
+            "U",
+            "R",
+            "T",
+            "L",
+            "E"
+          ],
+          "activationInstructions": "Press tilde (~), type TURTLE, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-887-853"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_weapons_ammo",
+      "title": "All Weapons & Ammo",
+      "categorySlug": "weapons",
+      "description": "Grants an expanded loadout of weapons with generous ammunition.",
+      "effect": "Unlocks pistols, SMG, rifle, shotgun, RPG, sniper, grenades, and melee gear.",
+      "tags": [
+        "weapons",
+        "guns",
+        "ammo",
+        "toolup",
+        "loadout"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "RadioTimes",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "TRIANGLE",
+            "R2",
+            "LEFT",
+            "L1",
+            "CROSS",
+            "RIGHT",
+            "TRIANGLE",
+            "DOWN",
+            "SQUARE",
+            "L1",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "Y",
+            "RT",
+            "LEFT",
+            "LB",
+            "A",
+            "RIGHT",
+            "Y",
+            "DOWN",
+            "X",
+            "LB",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "T",
+            "O",
+            "O",
+            "L",
+            "U",
+            "P"
+          ],
+          "activationInstructions": "Press tilde (~), type TOOLUP, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-866-587"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_lower_wanted",
+      "title": "Lower Wanted Level",
+      "categorySlug": "player",
+      "description": "Removes one star from your active police wanted level.",
+      "effect": "Reduces wanted level by 1 star per activation.",
+      "tags": [
+        "no police",
+        "remove police",
+        "clear police",
+        "no cops",
+        "clear stars",
+        "police",
+        "cops",
+        "wanted",
+        "stars",
+        "lower wanted",
+        "lawyerup"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R1",
+            "CIRCLE",
+            "R2",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter during gameplay; repeat to drop additional stars."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RB",
+            "B",
+            "RT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter during gameplay; repeat to drop additional stars."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "L",
+            "A",
+            "W",
+            "Y",
+            "E",
+            "R",
+            "U",
+            "P"
+          ],
+          "activationInstructions": "Press tilde (~), type LAWYERUP, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-5299-3787"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_raise_wanted",
+      "title": "Raise Wanted Level",
+      "categorySlug": "player",
+      "description": "Adds one star to your current wanted level.",
+      "effect": "Increases police pursuit intensity by 1 star per entry.",
+      "tags": [
+        "5 stars",
+        "max stars",
+        "police",
+        "cops",
+        "wanted",
+        "stars",
+        "raise wanted",
+        "more police",
+        "fugitive"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "RadioTimes"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "R1",
+            "CIRCLE",
+            "R2",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RB",
+            "B",
+            "RT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "F",
+            "U",
+            "G",
+            "I",
+            "T",
+            "I",
+            "V",
+            "E"
+          ],
+          "activationInstructions": "Press tilde (~), type FUGITIVE, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-3844-8483"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_recharge_ability",
+      "title": "Recharge Special Ability",
+      "categorySlug": "player",
+      "description": "Instantly refills the protagonist's special ability gauge.",
+      "effect": "Maxes Michael's bullet time, Franklin's driving focus, or Trevor's rage.",
+      "tags": [
+        "ability",
+        "special",
+        "powerup",
+        "recharge",
+        "meter"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CROSS",
+            "CROSS",
+            "SQUARE",
+            "R1",
+            "L1",
+            "CROSS",
+            "RIGHT",
+            "LEFT",
+            "CROSS"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "A",
+            "A",
+            "X",
+            "RB",
+            "LB",
+            "A",
+            "RIGHT",
+            "LEFT",
+            "A"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "P",
+            "O",
+            "W",
+            "E",
+            "R",
+            "U",
+            "P"
+          ],
+          "activationInstructions": "Press tilde (~), type POWERUP, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-769-3787"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_parachute",
+      "title": "Give Parachute",
+      "categorySlug": "player",
+      "description": "Equips a parachute instantly.",
+      "effect": "Places a ready-to-deploy parachute on your character's back.",
+      "tags": [
+        "parachute",
+        "skydive",
+        "sky",
+        "fly"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "RIGHT",
+            "L1",
+            "L2",
+            "R1",
+            "R2",
+            "R2",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "RIGHT",
+            "LB",
+            "LT",
+            "RB",
+            "RT",
+            "RT",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "S",
+            "K",
+            "Y",
+            "D",
+            "I",
+            "V",
+            "E"
+          ],
+          "activationInstructions": "Press tilde (~), type SKYDIVE, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-759-3483"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_explosive_ammo",
+      "title": "Explosive Bullets",
+      "categorySlug": "weapons",
+      "description": "Also known as Bang Bang — every bullet detonates on impact.",
+      "effect": "Turns all standard firearm shots into high-explosive rounds.",
+      "tags": [
+        "bang bang",
+        "explosive",
+        "bullets",
+        "highex",
+        "ammo"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "SQUARE",
+            "CROSS",
+            "LEFT",
+            "R1",
+            "R2",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "L1",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "X",
+            "A",
+            "LEFT",
+            "RB",
+            "RT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LB",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "H",
+            "I",
+            "G",
+            "H",
+            "E",
+            "X"
+          ],
+          "activationInstructions": "Press tilde (~), type HIGHEX, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-444-439"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_explosive_melee",
+      "title": "Explosive Melee Attacks",
+      "categorySlug": "weapons",
+      "description": "Every punch and kick creates an explosive blast.",
+      "effect": "Turns close-combat strikes into explosive impacts.",
+      "tags": [
+        "melee",
+        "punch",
+        "explosive",
+        "hothands",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "LEFT",
+            "CROSS",
+            "TRIANGLE",
+            "R1",
+            "CIRCLE",
+            "CIRCLE",
+            "CIRCLE",
+            "L2"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "LEFT",
+            "A",
+            "Y",
+            "RB",
+            "B",
+            "B",
+            "B",
+            "LT"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "H",
+            "O",
+            "T",
+            "H",
+            "A",
+            "N",
+            "D",
+            "S"
+          ],
+          "activationInstructions": "Press tilde (~), type HOTHANDS, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-4684-2637"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_flaming_bullets",
+      "title": "Flaming Bullets",
+      "categorySlug": "weapons",
+      "description": "Bullets ignite enemies and vehicles on contact.",
+      "effect": "Adds incendiary fire effects to all firearm rounds.",
+      "tags": [
+        "fire",
+        "flaming",
+        "bullets",
+        "incendiary",
+        "ammo"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "L1",
+            "R1",
+            "SQUARE",
+            "R1",
+            "LEFT",
+            "R2",
+            "R1",
+            "LEFT",
+            "SQUARE",
+            "RIGHT",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LB",
+            "RB",
+            "X",
+            "RB",
+            "LEFT",
+            "RT",
+            "RB",
+            "LEFT",
+            "X",
+            "RIGHT",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "I",
+            "N",
+            "C",
+            "E",
+            "N",
+            "D",
+            "I",
+            "A",
+            "R",
+            "Y"
+          ],
+          "activationInstructions": "Press tilde (~), type INCENDIARY, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-462-363-4279"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_slow_mo_aim",
+      "title": "Slow Motion Aim",
+      "categorySlug": "weapons",
+      "description": "Slows down time while aiming weapons.",
+      "effect": "Enter up to 3 times to strengthen the slow-down; enter a 4th time to disable.",
+      "tags": [
+        "slow",
+        "aim",
+        "deadeye",
+        "combat"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "G2A"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "SQUARE",
+            "L2",
+            "R1",
+            "TRIANGLE",
+            "LEFT",
+            "SQUARE",
+            "L2",
+            "RIGHT",
+            "CROSS"
+          ],
+          "activationInstructions": "Enter up to 3 times to increase level; 4th entry toggles off."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "X",
+            "LT",
+            "RB",
+            "Y",
+            "LEFT",
+            "X",
+            "LT",
+            "RIGHT",
+            "A"
+          ],
+          "activationInstructions": "Enter up to 3 times to increase level; 4th entry toggles off."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "D",
+            "E",
+            "A",
+            "D",
+            "E",
+            "Y",
+            "E"
+          ],
+          "activationInstructions": "Press tilde (~), type DEADEYE, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-332-3393"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_buzzard",
+      "title": "Spawn Buzzard Helicopter",
+      "categorySlug": "vehicles",
+      "description": "Spawns the armed Buzzard Attack Helicopter nearby.",
+      "effect": "Delivers a nimble military chopper with miniguns and homing rockets.",
+      "notes": "Requires open flat space around your character to spawn cleanly.",
+      "tags": [
+        "buzzard",
+        "helicopter",
+        "chopper",
+        "aircraft",
+        "buzzoff"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "CIRCLE",
+            "L1",
+            "CIRCLE",
+            "CIRCLE",
+            "CIRCLE",
+            "L1",
+            "L2",
+            "R1",
+            "TRIANGLE",
+            "CIRCLE",
+            "TRIANGLE"
+          ],
+          "activationInstructions": "Stand in an open area and enter the combo rapidly."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "B",
+            "LB",
+            "B",
+            "B",
+            "B",
+            "LB",
+            "LT",
+            "RB",
+            "Y",
+            "B",
+            "Y"
+          ],
+          "activationInstructions": "Stand in an open area and enter the combo rapidly."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "B",
+            "U",
+            "Z",
+            "Z",
+            "O",
+            "F",
+            "F"
+          ],
+          "activationInstructions": "Press tilde (~), type BUZZOFF, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-2899-633"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_comet",
+      "title": "Spawn Comet Sports Car",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Pfister Comet sports coupe in front of you.",
+      "effect": "Delivers the iconic rear-engine sports car immediately.",
+      "tags": [
+        "comet",
+        "car",
+        "sports",
+        "pfister"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "CIRCLE",
+            "R2",
+            "RIGHT",
+            "L1",
+            "L2",
+            "CROSS",
+            "CROSS",
+            "SQUARE",
+            "R1"
+          ],
+          "activationInstructions": "Enter rapidly in an open street or lot."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "B",
+            "RT",
+            "RIGHT",
+            "LB",
+            "LT",
+            "A",
+            "A",
+            "X",
+            "RB"
+          ],
+          "activationInstructions": "Enter rapidly in an open street or lot."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "C",
+            "O",
+            "M",
+            "E",
+            "T"
+          ],
+          "activationInstructions": "Press tilde (~), type COMET, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-266-38"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_rapid_gt",
+      "title": "Spawn Rapid GT",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Dewbauchee Rapid GT sports coupe.",
+      "effect": "Delivers the high-acceleration British grand tourer.",
+      "tags": [
+        "rapid gt",
+        "car",
+        "sports",
+        "dewbauchee"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "L1",
+            "CIRCLE",
+            "RIGHT",
+            "L1",
+            "R1",
+            "RIGHT",
+            "LEFT",
+            "CIRCLE",
+            "R2"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "LB",
+            "B",
+            "RIGHT",
+            "LB",
+            "RB",
+            "RIGHT",
+            "LEFT",
+            "B",
+            "RT"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "R",
+            "A",
+            "P",
+            "I",
+            "D",
+            "G",
+            "T"
+          ],
+          "activationInstructions": "Press tilde (~), type RAPIDGT, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-727-4348"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_stunt_plane",
+      "title": "Spawn Stunt Plane",
+      "categorySlug": "vehicles",
+      "description": "Spawns an agile aerobatic Mallard stunt plane.",
+      "effect": "Delivers a nimble prop plane ideal for loops and under-bridge challenges.",
+      "tags": [
+        "plane",
+        "stunt",
+        "aircraft",
+        "barnstorm",
+        "mallard"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "RIGHT",
+            "L1",
+            "L2",
+            "LEFT",
+            "R1",
+            "L1",
+            "L1",
+            "LEFT",
+            "LEFT",
+            "CROSS",
+            "TRIANGLE"
+          ],
+          "activationInstructions": "Enter in a wide open area."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "RIGHT",
+            "LB",
+            "LT",
+            "LEFT",
+            "RB",
+            "LB",
+            "LB",
+            "LEFT",
+            "LEFT",
+            "A",
+            "Y"
+          ],
+          "activationInstructions": "Enter in a wide open area."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "B",
+            "A",
+            "R",
+            "N",
+            "S",
+            "T",
+            "O",
+            "R",
+            "M"
+          ],
+          "activationInstructions": "Press tilde (~), type BARNSTORM, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-227-678-676"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_duster",
+      "title": "Spawn Crop Duster",
+      "categorySlug": "vehicles",
+      "description": "Spawns the classic biplane Duster aircraft.",
+      "effect": "Delivers a vintage crop duster biplane.",
+      "tags": [
+        "duster",
+        "plane",
+        "biplane",
+        "flyspray",
+        "aircraft"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "LEFT",
+            "R1",
+            "R1",
+            "R1",
+            "LEFT",
+            "TRIANGLE",
+            "TRIANGLE",
+            "CROSS",
+            "CIRCLE",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter in a wide open area."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "LEFT",
+            "RB",
+            "RB",
+            "RB",
+            "LEFT",
+            "Y",
+            "Y",
+            "A",
+            "B",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter in a wide open area."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "F",
+            "L",
+            "Y",
+            "S",
+            "P",
+            "R",
+            "A",
+            "Y"
+          ],
+          "activationInstructions": "Press tilde (~), type FLYSPRAY, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-359-77729"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_sanchez",
+      "title": "Spawn Sanchez Dirt Bike",
+      "categorySlug": "vehicles",
+      "description": "Spawns the rugged Maibatsu Sanchez motocross bike.",
+      "effect": "Ideal for climbing Mount Chiliad and off-road trails.",
+      "tags": [
+        "sanchez",
+        "dirt bike",
+        "motorcycle",
+        "offroad"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "CROSS",
+            "L1",
+            "CIRCLE",
+            "CIRCLE",
+            "L1",
+            "CIRCLE",
+            "R1",
+            "R2",
+            "L2",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "A",
+            "LB",
+            "B",
+            "B",
+            "LB",
+            "B",
+            "RB",
+            "RT",
+            "LT",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "O",
+            "F",
+            "F",
+            "R",
+            "O",
+            "A",
+            "D"
+          ],
+          "activationInstructions": "Press tilde (~), type OFFROAD, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-633-7629"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_pcj600",
+      "title": "Spawn PCJ-600 Motorcycle",
+      "categorySlug": "vehicles",
+      "description": "Spawns the agile Shitzu PCJ-600 street bike.",
+      "effect": "Delivers a fast sport motorcycle nearby.",
+      "tags": [
+        "pcj",
+        "motorcycle",
+        "bike",
+        "rocket"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R1",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "R2",
+            "LEFT",
+            "RIGHT",
+            "SQUARE",
+            "RIGHT",
+            "L2",
+            "L1",
+            "L1"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RB",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "RT",
+            "LEFT",
+            "RIGHT",
+            "X",
+            "RIGHT",
+            "LT",
+            "LB",
+            "LB"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "R",
+            "O",
+            "C",
+            "K",
+            "E",
+            "T"
+          ],
+          "activationInstructions": "Press tilde (~), type ROCKET, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-762-538"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_bmx",
+      "title": "Spawn BMX Bicycle",
+      "categorySlug": "vehicles",
+      "description": "Spawns a lightweight stunt BMX bicycle.",
+      "effect": "Great for skate parks and rooftop bunny hops.",
+      "tags": [
+        "bmx",
+        "bicycle",
+        "bike",
+        "bandit"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "SQUARE",
+            "CIRCLE",
+            "TRIANGLE",
+            "R1",
+            "R2"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "X",
+            "B",
+            "Y",
+            "RB",
+            "RT"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "B",
+            "A",
+            "N",
+            "D",
+            "I",
+            "T"
+          ],
+          "activationInstructions": "Press tilde (~), type BANDIT, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-226-348"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_limo",
+      "title": "Spawn Limousine",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Dundreary Stretch limousine.",
+      "effect": "Delivers a luxury stretch sedan right beside you.",
+      "tags": [
+        "limo",
+        "stretch",
+        "car",
+        "vinewood"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "RIGHT",
+            "L2",
+            "LEFT",
+            "LEFT",
+            "R1",
+            "L1",
+            "CIRCLE",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "RIGHT",
+            "LT",
+            "LEFT",
+            "LEFT",
+            "RB",
+            "LB",
+            "B",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "V",
+            "I",
+            "N",
+            "E",
+            "W",
+            "O",
+            "O",
+            "D"
+          ],
+          "activationInstructions": "Press tilde (~), type VINEWOOD, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-846-39663"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_trashmaster",
+      "title": "Spawn Trashmaster",
+      "categorySlug": "vehicles",
+      "description": "Spawns a heavy Trashmaster garbage truck.",
+      "effect": "Delivers an armored-feeling heavy utility truck.",
+      "tags": [
+        "trashmaster",
+        "garbage",
+        "truck",
+        "trashed"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "R1",
+            "CIRCLE",
+            "R1",
+            "LEFT",
+            "LEFT",
+            "R1",
+            "L1",
+            "CIRCLE",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "RB",
+            "B",
+            "RB",
+            "LEFT",
+            "LEFT",
+            "RB",
+            "LB",
+            "B",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "T",
+            "R",
+            "A",
+            "S",
+            "H",
+            "E",
+            "D"
+          ],
+          "activationInstructions": "Press tilde (~), type TRASHED, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-872-7433"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_caddy",
+      "title": "Spawn Golf Cart (Caddy)",
+      "categorySlug": "vehicles",
+      "description": "Spawns a compact golf cart.",
+      "effect": "Delivers the nimble Caddy golf cart nearby.",
+      "tags": [
+        "caddy",
+        "golf cart",
+        "vehicle",
+        "holein1"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "CIRCLE",
+            "L1",
+            "LEFT",
+            "R1",
+            "L2",
+            "CROSS",
+            "R1",
+            "L1",
+            "CIRCLE",
+            "CROSS"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "B",
+            "LB",
+            "LEFT",
+            "RB",
+            "LT",
+            "A",
+            "RB",
+            "LB",
+            "B",
+            "A"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "H",
+            "O",
+            "L",
+            "E",
+            "I",
+            "N",
+            "1"
+          ],
+          "activationInstructions": "Press tilde (~), type HOLEIN1, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-4653-461"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_change_weather",
+      "title": "Change Weather",
+      "categorySlug": "world",
+      "description": "Cycles Los Santos weather conditions.",
+      "effect": "Advances through overcast, rain, thunder, clearing, sunny, and snow presets.",
+      "tags": [
+        "weather",
+        "rain",
+        "snow",
+        "sunny",
+        "makeitrain"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GamesRadar"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "R2",
+            "CROSS",
+            "L1",
+            "L1",
+            "L2",
+            "L2",
+            "L2",
+            "SQUARE"
+          ],
+          "activationInstructions": "Re-enter to cycle to the next weather state."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RT",
+            "A",
+            "LB",
+            "LB",
+            "LT",
+            "LT",
+            "LT",
+            "X"
+          ],
+          "activationInstructions": "Re-enter to cycle to the next weather state."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "M",
+            "A",
+            "K",
+            "E",
+            "I",
+            "T",
+            "R",
+            "A",
+            "I",
+            "N"
+          ],
+          "activationInstructions": "Press tilde (~), type MAKEITRAIN, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-625-348-7246"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_moon_gravity",
+      "title": "Moon Gravity",
+      "categorySlug": "world",
+      "description": "Reduces gravity dramatically across the entire world.",
+      "effect": "Enter a vehicle after activating for huge floating jumps and slow descents.",
+      "tags": [
+        "gravity",
+        "moon",
+        "floater",
+        "physics",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "LEFT",
+            "L1",
+            "R1",
+            "L1",
+            "RIGHT",
+            "LEFT",
+            "L1",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly; get into a vehicle to feel full low-gravity physics."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "LEFT",
+            "LB",
+            "RB",
+            "LB",
+            "RIGHT",
+            "LEFT",
+            "LB",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly; get into a vehicle to feel full low-gravity physics."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "F",
+            "L",
+            "O",
+            "A",
+            "T",
+            "E",
+            "R"
+          ],
+          "activationInstructions": "Press tilde (~), type FLOATER, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-356-2837"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_super_jump",
+      "title": "Super Jump",
+      "categorySlug": "misc",
+      "description": "Enables soaring leaps onto rooftops and ledges.",
+      "effect": "Hold jump for higher vertical clearance. Combine with Invincibility for safe landings.",
+      "tags": [
+        "jump",
+        "super",
+        "hoptoit",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "LEFT",
+            "TRIANGLE",
+            "TRIANGLE",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "SQUARE",
+            "R1",
+            "R2"
+          ],
+          "activationInstructions": "Enter rapidly; hold Square to jump even higher."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "LEFT",
+            "Y",
+            "Y",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "X",
+            "RB",
+            "RT"
+          ],
+          "activationInstructions": "Enter rapidly; hold X to jump even higher."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "H",
+            "O",
+            "P",
+            "T",
+            "O",
+            "I",
+            "T"
+          ],
+          "activationInstructions": "Press tilde (~), type HOPTOIT, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-467-8648"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_fast_run",
+      "title": "Fast Run",
+      "categorySlug": "misc",
+      "description": "Dramatically increases sprinting speed on foot.",
+      "effect": "Cross streets and escape chases far faster on foot.",
+      "tags": [
+        "run",
+        "speed",
+        "sprint",
+        "catchme"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "TRIANGLE",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "L2",
+            "L1",
+            "SQUARE"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "Y",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LT",
+            "LB",
+            "X"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "C",
+            "A",
+            "T",
+            "C",
+            "H",
+            "M",
+            "E"
+          ],
+          "activationInstructions": "Press tilde (~), type CATCHME, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-228-8463"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_fast_swim",
+      "title": "Fast Swim",
+      "categorySlug": "misc",
+      "description": "Boosts swimming velocity through rivers and ocean waters.",
+      "effect": "Sprint-swim across the coast at high speed.",
+      "tags": [
+        "swim",
+        "speed",
+        "water",
+        "gotgills"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "LEFT",
+            "L1",
+            "RIGHT",
+            "RIGHT",
+            "R2",
+            "LEFT",
+            "L2",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "LEFT",
+            "LB",
+            "RIGHT",
+            "RIGHT",
+            "RT",
+            "LEFT",
+            "LT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "G",
+            "O",
+            "T",
+            "G",
+            "I",
+            "L",
+            "L",
+            "S"
+          ],
+          "activationInstructions": "Press tilde (~), type GOTGILLS, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-468-42637"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_drunk_mode",
+      "title": "Drunk Mode",
+      "categorySlug": "misc",
+      "description": "Makes your character stumble with wobbly camera effects.",
+      "effect": "Activates intoxicated animation and impaired driving.",
+      "tags": [
+        "drunk",
+        "liquor",
+        "funny",
+        "crazy"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "playstation_3"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "TRIANGLE",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "SQUARE",
+            "CIRCLE",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "xbox_series",
+            "xbox_one",
+            "xbox_360"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "Y",
+            "RIGHT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT",
+            "X",
+            "B",
+            "LEFT"
+          ],
+          "activationInstructions": "Enter rapidly during Story Mode gameplay."
+        },
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "L",
+            "I",
+            "Q",
+            "U",
+            "O",
+            "R"
+          ],
+          "activationInstructions": "Press tilde (~), type LIQUOR, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-547-861"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_skyfall",
+      "title": "Skyfall",
+      "categorySlug": "misc",
+      "description": "Teleports you high into the sky for a free-fall glide.",
+      "effect": "Spawns you far above Los Santos with no parachute equipped. Use Invincibility to survive.",
+      "notes": "No direct controller button combo exists on consoles — use the in-game phone dialer or PC console.",
+      "tags": [
+        "skyfall",
+        "fly",
+        "fall",
+        "glide",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "S",
+            "K",
+            "Y",
+            "F",
+            "A",
+            "L",
+            "L"
+          ],
+          "activationInstructions": "Press tilde (~), type SKYFALL, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-759-3255"
+          ],
+          "activationInstructions": "Open the in-game phone keypad, dial the number, and call."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_slow_mo",
+      "title": "Slow Motion World",
+      "categorySlug": "world",
+      "description": "Slows down the entire game world.",
+      "effect": "Stack up to 3 times to deepen the effect; enter a 4th time to restore normal speed.",
+      "notes": "Use the in-game phone dialer on modern consoles or the PC console.",
+      "tags": [
+        "slowmo",
+        "time",
+        "world",
+        "slow"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "S",
+            "L",
+            "O",
+            "W",
+            "M",
+            "O"
+          ],
+          "activationInstructions": "Press tilde (~), type SLOWMO, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-756-966"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_slippery_cars",
+      "title": "Slippery Cars (Drift)",
+      "categorySlug": "world",
+      "description": "Reduces tire grip so vehicles slide effortlessly around corners.",
+      "effect": "Creates exaggerated drifting physics across all cars.",
+      "tags": [
+        "drift",
+        "slippery",
+        "snowday",
+        "cars",
+        "physics"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "S",
+            "N",
+            "O",
+            "W",
+            "D",
+            "A",
+            "Y"
+          ],
+          "activationInstructions": "Press tilde (~), type SNOWDAY, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-766-9329"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_duke_odeath",
+      "title": "Spawn Duke O'Death",
+      "categorySlug": "vehicles",
+      "description": "Spawns the armored, bulletproof Duke O'Death muscle car.",
+      "effect": "Delivers Trevor's iconic armored muscle car. Phone/PC only (no controller combo).",
+      "unlockRequirement": "Complete the 'Duel' random event in Story Mode to unlock this vehicle.",
+      "tags": [
+        "duke",
+        "duke o death",
+        "armored car",
+        "bulletproof",
+        "muscle car",
+        "deathcar",
+        "car",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "D",
+            "E",
+            "A",
+            "T",
+            "H",
+            "C",
+            "A",
+            "R"
+          ],
+          "activationInstructions": "Press tilde (~), type DEATHCAR, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-3328-4227"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_kraken_sub",
+      "title": "Spawn Kraken Submarine",
+      "categorySlug": "vehicles",
+      "description": "Spawns the deep-sea Kraken submersible.",
+      "effect": "Delivers the underwater exploration sub. Spawn near water.",
+      "unlockRequirement": "Complete the Wildlife Photography Challenge in Story Mode.",
+      "tags": [
+        "kraken",
+        "sub",
+        "submarine",
+        "underwater",
+        "bubbles",
+        "boat",
+        "water",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "B",
+            "U",
+            "B",
+            "B",
+            "L",
+            "E",
+            "S"
+          ],
+          "activationInstructions": "Press tilde (~), type BUBBLES, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-282-2537"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad near water."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_dodo",
+      "title": "Spawn Dodo Seaplane",
+      "categorySlug": "vehicles",
+      "description": "Spawns the amphibious Dodo seaplane.",
+      "effect": "Lands and takes off from both water and runways.",
+      "unlockRequirement": "Complete the Sea Plane random event in Story Mode.",
+      "tags": [
+        "dodo",
+        "seaplane",
+        "plane",
+        "aircraft",
+        "water",
+        "extinct",
+        "vehicle"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "E",
+            "X",
+            "T",
+            "I",
+            "N",
+            "C",
+            "T"
+          ],
+          "activationInstructions": "Press tilde (~), type EXTINCT, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-398-4628"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad near water."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_director_mode",
+      "title": "Director Mode",
+      "categorySlug": "misc",
+      "description": "Opens Director Mode to play as actors, NPCs, and animals.",
+      "effect": "Launches Rockstar Director Mode with customizable time, weather, and wanted level.",
+      "tags": [
+        "director",
+        "actor",
+        "animals",
+        "jrtalent",
+        "npc",
+        "mode",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "GTABase",
+        "Steam Community"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "pc"
+          ],
+          "inputType": "KEYBOARD",
+          "sequence": [
+            "J",
+            "R",
+            "T",
+            "A",
+            "L",
+            "E",
+            "N",
+            "T"
+          ],
+          "activationInstructions": "Press tilde (~), type JRTALENT, and press Enter."
+        },
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-5782-5368"
+          ],
+          "activationInstructions": "Dial on the in-game phone keypad."
+        }
+      ]
+    },
+    {
+      "id": "gta_v_black_cellphone",
+      "title": "Black Cellphone (Explosion)",
+      "categorySlug": "misc",
+      "description": "Triggers an explosion overhead and switches the phone appearance to black.",
+      "effect": "Creates a dramatic aerial blast near your character and resizes/tints the phone.",
+      "notes": "Phone dialer only — no PC console command or controller combo exists.",
+      "tags": [
+        "black cellphone",
+        "phone",
+        "explosion",
+        "boom",
+        "emperor",
+        "secret",
+        "funny"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "IGN",
+        "RadioTimes"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5",
+            "playstation_4",
+            "xbox_series",
+            "xbox_one",
+            "pc"
+          ],
+          "inputType": "PHONE",
+          "sequence": [
+            "1-999-367-3767"
+          ],
+          "activationInstructions": "Open the in-game phone keypad, dial the number, and call."
+        }
+      ]
+    }
+  ]
+}

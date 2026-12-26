@@ -1,0 +1,3717 @@
+{
+  "gameId": "gta_vi",
+  "contentVersion": 3,
+  "cheats": [
+    {
+      "id": "gta_vi_money_250000",
+      "title": "$250,000 Cash",
+      "categorySlug": "player",
+      "description": "Instantly adds $250,000 to your active character's cash balance.",
+      "effect": "Instantly adds $250,000 to your active character's cash balance.",
+      "unlockRequirement": "Finish the main story (all 91 missions).",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "250",
+        "000",
+        "cash",
+        "money",
+        "rich",
+        "dollars",
+        "250k"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "UP",
+            "LEFT",
+            "DOWN",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_unlimited_focus",
+      "title": "Unlimited Focus",
+      "categorySlug": "player",
+      "description": "Your Focus ability meter never drains.",
+      "effect": "Your Focus ability meter never drains.",
+      "unlockRequirement": "Finish the main story.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "unlimited",
+        "focus",
+        "ability",
+        "meter",
+        "slow"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN",
+            "UP",
+            "DOWN",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_body_armor",
+      "title": "Body Armor",
+      "categorySlug": "player",
+      "description": "Refills or adds body armor directly to your inventory.",
+      "effect": "Refills or adds body armor directly to your inventory.",
+      "unlockRequirement": "Complete 100 workouts.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "body",
+        "armor",
+        "health",
+        "vest",
+        "shield"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_drunk_mode",
+      "title": "Drunk Mode",
+      "categorySlug": "player",
+      "description": "Immediately makes both you and your partner intoxicated.",
+      "effect": "Immediately makes both you and your partner intoxicated.",
+      "unlockRequirement": "Spend $2,500 on alcohol.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "drunk",
+        "mode",
+        "funny",
+        "crazy",
+        "alcohol"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "UP",
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "UP",
+            "UP",
+            "LEFT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_raise_heat_level",
+      "title": "Raise Heat Level",
+      "categorySlug": "player",
+      "description": "Escalates your current heat / wanted footprint across the map.",
+      "effect": "Escalates your current heat / wanted footprint across the map.",
+      "unlockRequirement": "Escape a 3-star wanted level 25 times.",
+      "notes": "Sequence confirmed by both sources, though HintAtlas labels this Lower/Escape Heat while LeonidaRef labels it Raise Heat Level. Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "raise",
+        "heat",
+        "level",
+        "police",
+        "cops",
+        "wanted",
+        "stars",
+        "5 stars",
+        "6 stars",
+        "more police",
+        "raise wanted"
+      ],
+      "verificationStatus": "DISPUTED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "DOWN",
+            "UP",
+            "DOWN",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "DOWN",
+            "UP",
+            "DOWN",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_raise_wanted_level",
+      "title": "Raise Wanted Level",
+      "categorySlug": "player",
+      "description": "Adds one star to your active wanted level.",
+      "effect": "Adds one star to your active wanted level.",
+      "unlockRequirement": "Lose a 3-star wanted level 50 times.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "raise",
+        "wanted",
+        "level",
+        "police",
+        "cops",
+        "stars",
+        "heat",
+        "5 stars",
+        "6 stars",
+        "more police",
+        "raise wanted"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "DOWN",
+            "RIGHT",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_no_fall_damage",
+      "title": "No Fall Damage",
+      "categorySlug": "player",
+      "description": "Makes your active character immune to fall damage.",
+      "effect": "Makes your active character immune to fall damage.",
+      "unlockRequirement": "Survive a freefall from 40 feet (or higher) 20 times.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "fall",
+        "damage",
+        "jump",
+        "sky",
+        "fly"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_parachute",
+      "title": "Parachute",
+      "categorySlug": "player",
+      "description": "Instantly equips a parachute onto your character.",
+      "effect": "Instantly equips a parachute onto your character.",
+      "unlockRequirement": "Complete 50 skydives or BASE jumps from 300 feet or higher.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "parachute",
+        "jump",
+        "sky",
+        "fly",
+        "fall"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_repair_vehicle",
+      "title": "Repair Vehicle",
+      "categorySlug": "player",
+      "description": "Instantly repairs body and engine damage on your current vehicle.",
+      "effect": "Instantly repairs body and engine damage on your current vehicle.",
+      "unlockRequirement": "Get 1st place in 10 races across Leonida.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "repair",
+        "vehicle"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "RIGHT",
+            "DOWN",
+            "RIGHT",
+            "RIGHT",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "RIGHT",
+            "DOWN",
+            "RIGHT",
+            "RIGHT",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_unlimited_nitrous",
+      "title": "Unlimited Nitrous",
+      "categorySlug": "player",
+      "description": "Grants unlimited nitrous boost and fuel on eligible Leonida vehicles.",
+      "effect": "Grants unlimited nitrous boost and fuel on eligible Leonida vehicles.",
+      "unlockRequirement": "Complete 50 stunt jumps across Leonida.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "unlimited",
+        "nitrous"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "RIGHT",
+            "DOWN",
+            "RIGHT",
+            "RIGHT",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "RIGHT",
+            "DOWN",
+            "RIGHT",
+            "RIGHT",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_attack_force",
+      "title": "Attack Force",
+      "categorySlug": "weapons",
+      "description": "Bullets and melee attacks violently launch targets on impact.",
+      "effect": "Bullets and melee attacks violently launch targets on impact.",
+      "unlockRequirement": "Finish the main story.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "attack",
+        "force"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_exploding_balls",
+      "title": "Exploding Balls",
+      "categorySlug": "weapons",
+      "description": "Causes sports balls and projectiles to detonate with explosive damage on impact.",
+      "effect": "Causes sports balls and projectiles to detonate with explosive damage on impact.",
+      "unlockRequirement": "Deal explosive damage to 20 enemies.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "exploding",
+        "balls"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_vehicle_force",
+      "title": "Vehicle Force",
+      "categorySlug": "weapons",
+      "description": "Vehicle collisions send targets flying with exaggerated force.",
+      "effect": "Vehicle collisions send targets flying with exaggerated force.",
+      "unlockRequirement": "Kill 25 enemies with a vehicle (civilians count).",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "vehicle",
+        "force"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_max_ammo",
+      "title": "Max Ammo",
+      "categorySlug": "weapons",
+      "description": "Refills all carried weapons to maximum ammunition capacity.",
+      "effect": "Refills all carried weapons to maximum ammunition capacity.",
+      "unlockRequirement": "Win 25 bronze medals or better at shooting ranges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "max",
+        "ammo",
+        "weapons",
+        "guns",
+        "bullets"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "UP",
+            "DOWN",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "UP",
+            "DOWN",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_infinite_ammo",
+      "title": "Infinite Ammo",
+      "categorySlug": "weapons",
+      "description": "Reserve weapon ammunition never runs out while active.",
+      "effect": "Reserve weapon ammunition never runs out while active.",
+      "unlockRequirement": "Win 25 silver medals or better at shooting ranges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "infinite",
+        "ammo",
+        "weapons",
+        "guns",
+        "bullets"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "DOWN",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "DOWN",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_no_reload",
+      "title": "No Reload",
+      "categorySlug": "weapons",
+      "description": "Grants infinite ammunition directly from the magazine with no reloads required.",
+      "effect": "Grants infinite ammunition directly from the magazine with no reloads required.",
+      "unlockRequirement": "Win 25 gold medals at shooting ranges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "reload",
+        "weapons",
+        "guns",
+        "bullets",
+        "ammo"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "DOWN",
+            "DOWN",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "DOWN",
+            "DOWN",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_all_explosive_weapons",
+      "title": "All Explosive Weapons",
+      "categorySlug": "weapons",
+      "description": "Adds all explosive weapons to your loadout with maximum ammunition.",
+      "effect": "Adds all explosive weapons to your loadout with maximum ammunition.",
+      "unlockRequirement": "Throw 100 grenades.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "all",
+        "explosive",
+        "weapons"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "UP",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "UP",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_incendiary_ammo",
+      "title": "Incendiary Ammo",
+      "categorySlug": "weapons",
+      "description": "Ignites targets on bullet impact with incendiary ammunition.",
+      "effect": "Ignites targets on bullet impact with incendiary ammunition.",
+      "unlockRequirement": "Burn 100 enemies with fire damage.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "incendiary",
+        "ammo",
+        "weapons",
+        "guns",
+        "bullets"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_exploding_bottles",
+      "title": "Exploding Bottles",
+      "categorySlug": "weapons",
+      "description": "Causes glass bottles across the world to explode when damaged.",
+      "effect": "Causes glass bottles across the world to explode when damaged.",
+      "unlockRequirement": "Throw 100 Molotovs.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "exploding",
+        "bottles"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "UP",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "UP",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_explosive_shotgun",
+      "title": "Explosive Shotgun",
+      "categorySlug": "weapons",
+      "description": "Grants a Mason & Keen Shortstraw shotgun loaded with explosive shells.",
+      "effect": "Grants a Mason & Keen Shortstraw shotgun loaded with explosive shells.",
+      "unlockRequirement": "Deal explosive damage to 100 enemies.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "explosive",
+        "shotgun"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_hauners_h_at",
+      "title": "Hauners H-AT (Rocket Launcher)",
+      "categorySlug": "weapons",
+      "description": "Adds the Hauners H-AT heavy rocket launcher to your loadout.",
+      "effect": "Adds the Hauners H-AT heavy rocket launcher to your loadout.",
+      "unlockRequirement": "Destroy 100 vehicles.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "hauners",
+        "rocket",
+        "launcher"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_maibatsu_boomazoom",
+      "title": "Spawn Maibatsu Boomazoom",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Maibatsu Boomazoom three-wheel mobility scooter nearby.",
+      "effect": "Spawns a Maibatsu Boomazoom three-wheel mobility scooter nearby.",
+      "unlockRequirement": "Complete 5 Shopping challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "maibatsu",
+        "boomazoom",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_mtl_pumper",
+      "title": "Spawn MTL Pumper (Fire Truck)",
+      "categorySlug": "vehicles",
+      "description": "Spawns an MTL Pumper fire truck nearby.",
+      "effect": "Spawns an MTL Pumper fire truck nearby.",
+      "unlockRequirement": "Discover the MTL Pumper in the Progress menu.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "mtl",
+        "pumper",
+        "fire",
+        "truck",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_hvy_bulldozer",
+      "title": "Spawn HVY Bulldozer",
+      "categorySlug": "vehicles",
+      "description": "Spawns an HVY Bulldozer heavy construction vehicle nearby.",
+      "effect": "Spawns an HVY Bulldozer heavy construction vehicle nearby.",
+      "unlockRequirement": "Discover the HVY Bulldozer in the Progress menu.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "hvy",
+        "bulldozer",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_interstate_ambulance",
+      "title": "Spawn Interstate Ambulance",
+      "categorySlug": "vehicles",
+      "description": "Spawns an Interstate Ambulance emergency vehicle nearby.",
+      "effect": "Spawns an Interstate Ambulance emergency vehicle nearby.",
+      "unlockRequirement": "Discover the Interstate Ambulance in the Progress menu.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "interstate",
+        "ambulance",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_airboat_09",
+      "title": "Spawn Airboat 09",
+      "categorySlug": "vehicles",
+      "description": "Spawns an Airboat 09 swamp watercraft nearby.",
+      "effect": "Spawns an Airboat 09 swamp watercraft nearby.",
+      "unlockRequirement": "Complete 5 Survival challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "airboat",
+        "vehicle",
+        "car",
+        "boat",
+        "water"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "DOWN",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "DOWN",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_bravado_banshee",
+      "title": "Spawn Bravado Banshee",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Bravado Banshee sports car nearby.",
+      "effect": "Spawns a Bravado Banshee sports car nearby.",
+      "unlockRequirement": "Complete all Combat challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "bravado",
+        "banshee",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "UP",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "UP",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_tuff_bmx",
+      "title": "Spawn Tuff BMX",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Tuff BMX stunt bicycle nearby.",
+      "effect": "Spawns a Tuff BMX stunt bicycle nearby.",
+      "unlockRequirement": "Complete 5 Fitness challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "tuff",
+        "bmx",
+        "vehicle",
+        "car",
+        "bike",
+        "motorcycle"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_nagasaki_carbon_rs",
+      "title": "Spawn Nagasaki Carbon RS",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Nagasaki Carbon RS sportbike nearby.",
+      "effect": "Spawns a Nagasaki Carbon RS sportbike nearby.",
+      "unlockRequirement": "Complete all Exploration challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "nagasaki",
+        "carbon",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_65_vapid_dominator",
+      "title": "Spawn '65 Vapid Dominator",
+      "categorySlug": "vehicles",
+      "description": "Spawns a classic '65 Vapid Dominator muscle car nearby.",
+      "effect": "Spawns a classic '65 Vapid Dominator muscle car nearby.",
+      "unlockRequirement": "Complete all Fitness challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "vapid",
+        "dominator",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_progen_emerus",
+      "title": "Spawn Progen Emerus",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Progen Emerus hypercar nearby.",
+      "effect": "Spawns a Progen Emerus hypercar nearby.",
+      "unlockRequirement": "Complete all Vehicle challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "progen",
+        "emerus",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_inflatable_flamingo",
+      "title": "Spawn Inflatable Flamingo",
+      "categorySlug": "vehicles",
+      "description": "Spawns a rideable Inflatable Flamingo float nearby.",
+      "effect": "Spawns a rideable Inflatable Flamingo float nearby.",
+      "unlockRequirement": "Destroy 50 Cocaine Flamingos.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "inflatable",
+        "flamingo",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "DOWN",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "DOWN",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_vapid_stanier_g2_taxi",
+      "title": "Spawn Vapid Stanier G2 Taxi",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Vapid Stanier G2 Taxi cab nearby.",
+      "effect": "Spawns a Vapid Stanier G2 Taxi cab nearby.",
+      "unlockRequirement": "Complete 5 Sports challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "vapid",
+        "stanier",
+        "taxi",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "RIGHT",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_hauners_p996_lazer",
+      "title": "Spawn Hauners P-996 Lazer (Jet)",
+      "categorySlug": "vehicles",
+      "description": "Spawns the military Hauners P-996 Lazer fighter jet nearby.",
+      "effect": "Spawns the military Hauners P-996 Lazer fighter jet nearby.",
+      "unlockRequirement": "Complete all 80 challenges in the game.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "hauners",
+        "996",
+        "lazer",
+        "jet",
+        "vehicle",
+        "car",
+        "plane",
+        "aircraft",
+        "fly"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "UP",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "UP",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_lapwing_mallard",
+      "title": "Spawn Lapwing Mallard (Stunt Plane)",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Lapwing Mallard stunt plane nearby.",
+      "effect": "Spawns a Lapwing Mallard stunt plane nearby.",
+      "unlockRequirement": "Complete 5 Vehicle challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "lapwing",
+        "mallard",
+        "stunt",
+        "plane",
+        "vehicle",
+        "car",
+        "jet",
+        "aircraft",
+        "fly"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "UP",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "UP",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_brimstone_golfer",
+      "title": "Spawn Brimstone Golfer",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Brimstone Golfer cart nearby.",
+      "effect": "Spawns a Brimstone Golfer cart nearby.",
+      "unlockRequirement": "Complete all Sports challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "brimstone",
+        "golfer",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_hauners_rhino_tank",
+      "title": "Spawn Hauners Rhino Tank",
+      "categorySlug": "vehicles",
+      "description": "Spawns the armored military Hauners Rhino Tank nearby.",
+      "effect": "Spawns the armored military Hauners Rhino Tank nearby.",
+      "unlockRequirement": "Complete all Survival challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "hauners",
+        "rhino",
+        "tank",
+        "vehicle",
+        "car",
+        "military"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "LEFT",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_maibatsu_sanchez",
+      "title": "Spawn Maibatsu Sanchez",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Maibatsu Sanchez dirt bike nearby.",
+      "effect": "Spawns a Maibatsu Sanchez dirt bike nearby.",
+      "unlockRequirement": "Complete 5 Criminal challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "maibatsu",
+        "sanchez",
+        "vehicle",
+        "car",
+        "bike",
+        "motorcycle"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_nagasaki_sea_sparrow",
+      "title": "Spawn Nagasaki Sea Sparrow (Helicopter)",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Nagasaki Sea Sparrow amphibious helicopter nearby.",
+      "effect": "Spawns a Nagasaki Sea Sparrow amphibious helicopter nearby.",
+      "unlockRequirement": "Complete 5 Exploration challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "nagasaki",
+        "sea",
+        "sparrow",
+        "helicopter",
+        "vehicle",
+        "car",
+        "chopper",
+        "heli",
+        "aircraft"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "UP",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "UP",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_speeder_700_gt",
+      "title": "Spawn Speeder 700 GT",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Speeder 700 GT boat / watercraft nearby.",
+      "effect": "Spawns a Speeder 700 GT boat / watercraft nearby.",
+      "unlockRequirement": "Complete 5 Combat challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "speeder",
+        "700",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "DOWN",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "DOWN",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_truffade_thrax",
+      "title": "Spawn Truffade Thrax",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Truffade Thrax hypercar nearby.",
+      "effect": "Spawns a Truffade Thrax hypercar nearby.",
+      "unlockRequirement": "Complete all Shopping challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "truffade",
+        "thrax",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "RIGHT",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_spawn_western_zombie_bobber",
+      "title": "Spawn Western Zombie Bobber",
+      "categorySlug": "vehicles",
+      "description": "Spawns a Western Zombie Bobber motorcycle nearby.",
+      "effect": "Spawns a Western Zombie Bobber motorcycle nearby.",
+      "unlockRequirement": "Complete all Criminal challenges.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "spawn",
+        "western",
+        "zombie",
+        "bobber",
+        "vehicle",
+        "car"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "LEFT",
+            "UP",
+            "RIGHT",
+            "DOWN",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_cycle_weather",
+      "title": "Cycle Weather",
+      "categorySlug": "world",
+      "description": "Cycles through Leonida weather states (clear, rain, storm, overcast, etc.).",
+      "effect": "Cycles through Leonida weather states (clear, rain, storm, overcast, etc.).",
+      "unlockRequirement": "Finish the main story.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "cycle",
+        "weather",
+        "rain",
+        "storm",
+        "sun",
+        "world"
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReferences": [
+        "LeonidaRef",
+        "HintAtlas"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": true,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_move_time_forward",
+      "title": "Move Time Forward",
+      "categorySlug": "world",
+      "description": "Advances the in-game clock forward.",
+      "effect": "Advances the in-game clock forward.",
+      "unlockRequirement": "Find 10 collectible watches.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "move",
+        "time",
+        "forward"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_pause_time_of_day",
+      "title": "Pause Time of Day",
+      "categorySlug": "world",
+      "description": "Freezes the current time-of-day lighting cycle.",
+      "effect": "Freezes the current time-of-day lighting cycle.",
+      "unlockRequirement": "Find 20 collectible watches.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "pause",
+        "time",
+        "day"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "DOWN",
+            "RIGHT",
+            "UP",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_cataclysm",
+      "title": "Cataclysm Filter",
+      "categorySlug": "filters",
+      "description": "Fills the world with murky apocalyptic smoke.",
+      "effect": "Fills the world with murky apocalyptic smoke.",
+      "unlockRequirement": "Discover Martha's Vamos in the Progress menu.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "cataclysm",
+        "filter",
+        "weather",
+        "rain",
+        "storm",
+        "sun",
+        "world",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_dollhouse",
+      "title": "Dollhouse Filter",
+      "categorySlug": "filters",
+      "description": "Applies a vivid color filter with a narrow cinematic aspect ratio.",
+      "effect": "Applies a vivid color filter with a narrow cinematic aspect ratio.",
+      "unlockRequirement": "Spend 8 hours with your partner.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "dollhouse",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "DOWN",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "DOWN",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_faded_glory",
+      "title": "Faded Glory Filter",
+      "categorySlug": "filters",
+      "description": "Applies a desaturated vintage film screen filter.",
+      "effect": "Applies a desaturated vintage film screen filter.",
+      "unlockRequirement": "Rob 50 stores with your partner.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "faded",
+        "glory",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "LEFT",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_dark_mirror",
+      "title": "Dark Mirror Filter",
+      "categorySlug": "filters",
+      "description": "Flips the world upside down and renders it dark monochrome.",
+      "effect": "Flips the world upside down and renders it dark monochrome.",
+      "unlockRequirement": "Make $500,000 selling vehicles.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "dark",
+        "mirror",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_videotape",
+      "title": "Videotape Filter",
+      "categorySlug": "filters",
+      "description": "Applies a VHS / camcorder videotape overlay.",
+      "effect": "Applies a VHS / camcorder videotape overlay.",
+      "unlockRequirement": "Complete 50 activities with your partner.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "videotape",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_fisheye",
+      "title": "Fisheye Filter",
+      "categorySlug": "filters",
+      "description": "Applies a wide-angle fisheye camera lens effect.",
+      "effect": "Applies a wide-angle fisheye camera lens effect.",
+      "unlockRequirement": "Catch 100 fish.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "fisheye",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "LEFT",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "LEFT",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_pixel_art",
+      "title": "Pixel Art Filter",
+      "categorySlug": "filters",
+      "description": "Applies a pixelated retro game visual overlay.",
+      "effect": "Applies a pixelated retro game visual overlay.",
+      "unlockRequirement": "Make $250,000 selling collectibles.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "pixel",
+        "art",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "LEFT",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "LEFT",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_hellscape",
+      "title": "Hellscape Filter",
+      "categorySlug": "filters",
+      "description": "Turns Leonida into an intense red-and-orange palette with heavy heat haze.",
+      "effect": "Turns Leonida into an intense red-and-orange palette with heavy heat haze.",
+      "unlockRequirement": "Steal 100 police vehicles.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "hellscape",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "LEFT",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "LEFT",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_fast_forward",
+      "title": "Fast Forward Filter",
+      "categorySlug": "filters",
+      "description": "Applies motion blur and accelerates cloud movements.",
+      "effect": "Applies motion blur and accelerates cloud movements.",
+      "unlockRequirement": "Complete 50 meditations.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "fast",
+        "forward",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "DOWN",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "DOWN",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_migraine",
+      "title": "Migraine Filter",
+      "categorySlug": "filters",
+      "description": "Applies a blurred, visually distorted screen effect.",
+      "effect": "Applies a blurred, visually distorted screen effect.",
+      "unlockRequirement": "Survive 6 minutes with a 6-star Wanted level.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "migraine",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "DOWN",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "DOWN",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_golden_hour",
+      "title": "Golden Hour Filter",
+      "categorySlug": "filters",
+      "description": "Applies a warm golden-hour color grade with a widescreen aspect ratio.",
+      "effect": "Applies a warm golden-hour color grade with a widescreen aspect ratio.",
+      "unlockRequirement": "Spend 4 hours holding hands.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "golden",
+        "hour",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_powdered_sugar",
+      "title": "Powdered Sugar Filter",
+      "categorySlug": "filters",
+      "description": "Turns the world white with sparkling highlights.",
+      "effect": "Turns the world white with sparkling highlights.",
+      "unlockRequirement": "Scan all space debris with WAiNK.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "powdered",
+        "sugar",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "RIGHT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_pinhole",
+      "title": "Pinhole Filter",
+      "categorySlug": "filters",
+      "description": "Switches presentation to a pinhole camera vignette view.",
+      "effect": "Switches presentation to a pinhole camera vignette view.",
+      "unlockRequirement": "Clear 25 gang operations with your partner.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "pinhole",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_bubblegum",
+      "title": "Bubblegum Filter",
+      "categorySlug": "filters",
+      "description": "Turns the world purple and yellow with sparkling highlights.",
+      "effect": "Turns the world purple and yellow with sparkling highlights.",
+      "unlockRequirement": "Find all 24 collectible cards for the Vice City Flamingos set.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "bubblegum",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "DOWN",
+            "DOWN"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_neon_jungle",
+      "title": "Neon Jungle Filter",
+      "categorySlug": "filters",
+      "description": "Adds high-contrast neon highlights across the world.",
+      "effect": "Adds high-contrast neon highlights across the world.",
+      "unlockRequirement": "Discover all 16 Girlypop vehicles.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "neon",
+        "jungle",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "UP",
+            "LEFT"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    },
+    {
+      "id": "gta_vi_filter_yesteryear",
+      "title": "Yesteryear Filter",
+      "categorySlug": "filters",
+      "description": "Applies a black-and-white CRT television screen filter.",
+      "effect": "Applies a black-and-white CRT television screen filter.",
+      "unlockRequirement": "Discover the Ridgway.",
+      "notes": "Activating any cheat disables saving and trophies/achievements for the session.",
+      "tags": [
+        "yesteryear",
+        "filter",
+        "screen",
+        "visual",
+        "camera",
+        "effect",
+        "shader"
+      ],
+      "verificationStatus": "REPORTED",
+      "sourceReferences": [
+        "LeonidaRef"
+      ],
+      "lastVerifiedAt": "2026-12-24",
+      "isPopular": false,
+      "inputs": [
+        {
+          "platforms": [
+            "playstation_5"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold L1 + tap R1, then enter the D-Pad sequence."
+        },
+        {
+          "platforms": [
+            "xbox_series"
+          ],
+          "inputType": "CONTROLLER",
+          "sequence": [
+            "DOWN",
+            "DOWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "LEFT",
+            "LEFT",
+            "RIGHT",
+            "UP"
+          ],
+          "activationInstructions": "Open Phone (D-Pad Up), hold LB + tap RB, then enter the D-Pad sequence."
+        }
+      ]
+    }
+  ]
+}
